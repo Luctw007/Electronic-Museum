@@ -1,0 +1,68 @@
+{
+  "emulator": "none",
+  "version": "1.0.0",
+  "system": "Osborne 1",
+  "media_hint": "floppy",
+  "bios_required": false,
+  "bios_guide_url": null,
+  "output_sinks": [
+    {
+      "id": "internal_crt_0",
+      "surface": "internal_crt",
+      "type": "video",
+      "format": "text"
+    },
+    {
+      "id": "speaker_0",
+      "surface": "speaker",
+      "type": "audio",
+      "format": "pcm16"
+    }
+  ],
+  "input_map": {
+    "power": {
+      "map": "keyboard",
+      "key": "KEY_POWER"
+    },
+    "enter": {
+      "map": "keyboard",
+      "key": "KEY_ENTER"
+    },
+    "escape": {
+      "map": "keyboard",
+      "key": "KEY_ESCAPE"
+    },
+    "backspace": {
+      "map": "keyboard",
+      "key": "KEY_BACKSPACE"
+    },
+    "up": {
+      "map": "keyboard",
+      "key": "KEY_UP"
+    },
+    "down": {
+      "map": "keyboard",
+      "key": "KEY_DOWN"
+    },
+    "left": {
+      "map": "keyboard",
+      "key": "KEY_LEFT"
+    },
+    "right": {
+      "map": "keyboard",
+      "key": "KEY_RIGHT"
+    },
+    "drive_a_select": {
+      "map": "keyboard",
+      "key": "KEY_A"
+    },
+    "drive_b_select": {
+      "map": "keyboard",
+      "key": "KEY_B"
+    },
+    "reset": {
+      "map": "keyboard",
+      "key": "KEY_RESET"
+    }
+  }
+}

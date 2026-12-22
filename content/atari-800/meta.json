@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "id": "atari-800",
+    "name": {
+      "zh": "Atari 800（8 位家用电脑）",
+      "en": "Atari 800 (8-bit Home Computer)"
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1979,
+    "manufacturer": "Atari",
+    "category": "personal-computer",
+    "description": "Atari 于 1979 年推出的 8 位家用电脑，搭载 MOS 6502 处理器，以 ANTIC（图形）、GTIA（彩色图形）、POKEY（声音与 I/O）三颗协处理器分工协作，在 8 位时代实现远超同侪的图形与声音能力，是「8 位多媒体支流」的代表。",
+    "authors": [
+      {
+        "name": "TASK-358-B 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Atari 8-bit computers",
+        "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+        "license": "cc",
+        "accessed_at": "2026-12-07"
+      },
+      {
+        "type": "documentation",
+        "title": "Computer History Museum — Atari",
+        "url": "https://www.computerhistory.org/",
+        "license": "visual_reference_only",
+        "accessed_at": "2026-12-07"
+      },
+      {
+        "type": "documentation",
+        "title": "Atari800 — Atari 8 位模拟器（候选）",
+        "url": "https://github.com/atari800/atari800",
+        "license": "licensed",
+        "accessed_at": "2026-12-07"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "Atari 800 整机，1979 年推出的 8 位家用电脑，以 6502 处理器与 ANTIC/GTIA/POKEY 三芯片实现 8 位时代出众的图形与声音能力，是「8 位多媒体支流」的代表。"
+      },
+      "transform": {
+        "translation": [0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": null,
+      "children": ["case", "keyboard", "cartridge_slot", "motherboard", "ports"],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "multimedia_branch",
+        "atari_2600_lineage",
+        "coprocessor_division",
+        "atari_glory"
+      ]
+    },
+    {
+      "id": "case",
+      "name": "键盘一体机箱",
+      "role": {
+        "zh": "键盘一体机箱在整机中容纳主板、键盘与卡带槽，是 Atari 800 的计算核心与输入设备的合体外壳。"
+      },
+      "transform": {
+        "translation": [0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": ["case_role", "all_in_one_case"],
+      "mesh_ref": "assemblies/case.gltf"
+    },
+    {
+      "id": "keyboard",
+      "name": "键盘",
+      "role": {
+        "zh": "一体式键盘在整机中提供字符输入与游戏控制，包含字母键与 START/SELECT/OPTION 等功能键，是 Atari 800 的主要输入界面。"
+      },
+      "transform": {
+        "translation": [0, 0, 0.3],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": ["key_a", "key_start", "key_option"],
+      "annotations": ["keyboard_role", "function_keys"],
+      "mesh_ref": "assemblies/keyboard.gltf"
+    },
+    {
+      "id": "cartridge_slot",
+      "name": "卡带槽",
+      "role": {
+        "zh": "卡带槽在整机中承载 ROM 游戏与软件卡带，插入即玩，是 Atari 800 加载程序的主要介质入口。"
+      },
+      "transform": {
+        "translation": [0, 0.4, 0.25],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": ["cartridge_slot_role", "cartridge_media"],
+      "mesh_ref": "assemblies/cartridge_slot.gltf"
+    },
+    {
+      "id": "motherboard",
+      "name": "主板",
+      "role": {
+        "zh": "主板在整机中承载 6502 处理器与 ANTIC/GTIA/POKEY 三颗协处理器及内存，是 Atari 800 图形声音能力的中枢。"
+      },
+      "transform": {
+        "translation": [0, 0, 0.05],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": ["cpu_6502", "antic_chip", "gtia_chip", "pokey_chip", "ram"],
+      "annotations": ["motherboard_role", "chipset_trio"],
+      "mesh_ref": "assemblies/motherboard.gltf"
+    },
+    {
+      "id": "ports",
+      "name": "接口面板",
+      "role": {
+        "zh": "接口面板在整机中提供四个控制器接口与电源开关，四个手柄口是 Atari 800 支持多人同乐的代表性设计。"
+      },
+      "transform": {
+        "translation": [0.25, 0, 0.35],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": ["joystick_port", "power_switch"],
+      "annotations": ["ports_role", "four_controller_ports"],
+      "mesh_ref": "assemblies/ports.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "key_a",
+      "name": "字母键 A",
+      "type": "key",
+      "role": {
+        "zh": "字母键 A 在整机中输入字符 A，是 Atari 800 一体式键盘矩阵的一员。"
+      },
+      "assembly": "keyboard",
+      "annotations": ["key_a_role"]
+    },
+    {
+      "id": "key_start",
+      "name": "START 键",
+      "type": "key",
+      "role": {
+        "zh": "START 键在整机中启动游戏或确认操作，是 Atari 800 功能键排的一员，与游戏机手柄文化一脉相承。"
+      },
+      "assembly": "keyboard",
+      "annotations": ["key_start_role"]
+    },
+    {
+      "id": "key_option",
+      "name": "OPTION 键",
+      "type": "key",
+      "role": {
+        "zh": "OPTION 键在整机中选择启动模式或游戏选项，是 Atari 800 功能键排的一员。"
+      },
+      "assembly": "keyboard",
+      "annotations": ["key_option_role"]
+    },
+    {
+      "id": "cpu_6502",
+      "name": "MOS 6502 处理器",
+      "type": "cpu",
+      "role": {
+        "zh": "MOS 6502 处理器在整机中作为主 CPU 执行程序，1.79 MHz 主频，是 1970 年代末众多家用电脑的主力芯片。"
+      },
+      "assembly": "motherboard",
+      "annotations": ["cpu_6502_role", "cpu_6502_arch"]
+    },
+    {
+      "id": "antic_chip",
+      "name": "ANTIC 图形协处理器",
+      "type": "chip",
+      "role": {
+        "zh": "ANTIC 图形协处理器在整机中生成显示列表与画面数据，把 CPU 从逐行绘制中解放出来，是 Atari 800 图形能力的引擎。"
+      },
+      "assembly": "motherboard",
+      "annotations": ["antic_chip_role", "display_list"]
+    },
+    {
+      "id": "gtia_chip",
+      "name": "GTIA 彩色图形芯片",
+      "type": "chip",
+      "role": {
+        "zh": "GTIA 彩色图形芯片在整机中为 ANTIC 生成的画面着色，提供 128 色调色板与精灵图形，是 Atari 800 色彩表现的核心。"
+      },
+      "assembly": "motherboard",
+      "annotations": ["gtia_chip_role", "color_palette"]
+    },
+    {
+      "id": "pokey_chip",
+      "name": "POKEY 声音与 I/O 芯片",
+      "type": "chip",
+      "role": {
+        "zh": "POKEY 芯片在整机中负责四声道音频与键盘/串行 I/O，是 Atari 800 的声音引擎，为 8 位时代带来出色的电子音乐。"
+      },
+      "assembly": "motherboard",
+      "annotations": ["pokey_chip_role", "four_channel_audio"]
+    },
+    {
+      "id": "ram",
+      "name": "内存",
+      "type": "memory",
+      "role": {
+        "zh": "内存条在整机中存储运行中的程序与数据，Atari 800 早期型号提供 8KB 起步并可扩展，容量依配置而定。"
+      },
+      "assembly": "motherboard",
+      "annotations": ["ram_role"]
+    },
+    {
+      "id": "joystick_port",
+      "name": "控制器接口",
+      "type": "port",
+      "role": {
+        "zh": "控制器接口在整机中连接操纵杆，四个接口支持多人同乐，是 Atari 800 家庭娱乐定位的标志性设计。"
+      },
+      "assembly": "ports",
+      "annotations": ["joystick_port_role"]
+    },
+    {
+      "id": "power_switch",
+      "name": "电源开关",
+      "type": "switch",
+      "role": {
+        "zh": "电源开关在整机中控制主机通断电，位于接口面板一侧，是 Atari 800 日常操作的起点。"
+      },
+      "assembly": "ports",
+      "annotations": ["power_switch_role"]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "需核实",
+    "system": "Atari 800",
+    "media_hint": "cartridge",
+    "bios_required": true,
+    "bios_guide_url": "需自备 Atari OS ROM 与卡带镜像，本包不随附",
+    "output_sinks": [
+      {
+        "id": "external_crt_0",
+        "surface": "external_crt",
+        "type": "video",
+        "format": "rgb"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm16"
+      }
+    ],
+    "input_map": {
+      "power": {
+        "map": "keyboard",
+        "key": "KEY_POWER"
+      },
+      "reset": {
+        "map": "keyboard",
+        "key": "KEY_RESET"
+      },
+      "start": {
+        "map": "keyboard",
+        "key": "KEY_START"
+      },
+      "option": {
+        "map": "keyboard",
+        "key": "KEY_SELECT"
+      },
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "space": {
+        "map": "keyboard",
+        "key": "KEY_SPACE"
+      },
+      "joy_x": {
+        "map": "joystick",
+        "key": "axis_x"
+      },
+      "joy_y": {
+        "map": "joystick",
+        "key": "axis_y"
+      },
+      "joy_fire": {
+        "map": "joystick",
+        "key": "btn0"
+      }
+    }
+  }
+}

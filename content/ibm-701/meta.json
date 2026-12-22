@@ -1,0 +1,405 @@
+{
+  "meta": {
+    "id": "ibm-701",
+    "name": {
+      "zh": "IBM 701",
+      "en": "IBM 701 Defense Calculator"
+    },
+    "intro": {
+      "zh": "IBM 701 是 IBM 1952 年推出的首台商用电子计算机，代号「国防计算器」，以真空管运算、Williams 管存储，面向科学与国防计算，是 IBM 从制表机公司转向电子计算机的起点。",
+      "en": "The IBM 701, IBM's first commercial electronic computer (1952), code-named the Defense Calculator, used vacuum tubes for logic and Williams tubes for storage, aimed at scientific and defense computing."
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1952,
+    "manufacturer": "IBM",
+    "category": "mainframe",
+    "description": "IBM 701（1952）：真空管逻辑、Williams 管存储、磁带 I/O、成排机柜与控制台；演示向（emulator=none，无成熟模拟器，候选需核实）。",
+    "authors": [
+      {
+        "name": "TASK-393-C 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — IBM 701（索引）",
+        "url": "https://en.wikipedia.org/wiki/IBM_701",
+        "license": "cc",
+        "accessed_at": "2026-12-10"
+      },
+      {
+        "type": "documentation",
+        "title": "Computer History Museum — IBM 701（视觉参考）",
+        "url": "https://www.computerhistory.org/",
+        "license": "visual_reference_only",
+        "accessed_at": "2026-12-10"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "IBM 701 整机，1952 年推出的 IBM 首台商用电子计算机，以真空管与 Williams 管存储承载科学与国防计算，是 IBM 大型机血脉的起点。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": null,
+      "children": [
+        "cpu_cabinet",
+        "williams_tube",
+        "tape_drive",
+        "console",
+        "printer"
+      ],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "defense_calculator",
+        "ibm_transition"
+      ]
+    },
+    {
+      "id": "cpu_cabinet",
+      "name": "中央处理机柜",
+      "role": {
+        "zh": "中央处理机柜在整机中容纳真空管逻辑与运算控制电路，是三排抽屉式机柜组成的算力核心。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "control_unit",
+        "arithmetic_unit"
+      ],
+      "annotations": [
+        "cpu_cabinet_role",
+        "vacuum_logic"
+      ],
+      "mesh_ref": "assemblies/cpu_cabinet.gltf"
+    },
+    {
+      "id": "williams_tube",
+      "name": "Williams 管存储机柜",
+      "role": {
+        "zh": "Williams 管存储机柜在整机中安置阴极射线管存储阵列，用荧光屏上的电荷点保存二进制位。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "crt_store",
+        "deflection_circuit"
+      ],
+      "annotations": [
+        "williams_tube_role",
+        "williams_storage"
+      ],
+      "mesh_ref": "assemblies/williams_tube.gltf"
+    },
+    {
+      "id": "tape_drive",
+      "name": "磁带机",
+      "role": {
+        "zh": "磁带机在整机中承担批量输入输出，把程序与数据以磁带形式送入主机。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "tape_head",
+        "tape_reel"
+      ],
+      "annotations": [
+        "tape_drive_role",
+        "tape_batch"
+      ],
+      "mesh_ref": "assemblies/tape_drive.gltf"
+    },
+    {
+      "id": "console",
+      "name": "操作控制台",
+      "role": {
+        "zh": "操作控制台在整机中提供拨键开关与指示灯，是操作员启动、检视与干预程序的直接接口。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "switch_panel",
+        "lamp_panel"
+      ],
+      "annotations": [
+        "console_role",
+        "operator_console"
+      ],
+      "mesh_ref": "assemblies/console.gltf"
+    },
+    {
+      "id": "printer",
+      "name": "行式打印机",
+      "role": {
+        "zh": "行式打印机在整机中把计算结果落成纸面，是那个年代最常用的输出方式。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "print_unit"
+      ],
+      "annotations": [
+        "printer_role",
+        "printout"
+      ],
+      "mesh_ref": "assemblies/printer.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "control_unit",
+      "name": "控制单元",
+      "type": "control",
+      "role": {
+        "zh": "控制单元在整机中按指令节拍调度运算与存储，是真空管逻辑的中枢。"
+      },
+      "assembly": "cpu_cabinet",
+      "annotations": [
+        "control_unit_role"
+      ]
+    },
+    {
+      "id": "arithmetic_unit",
+      "name": "运算单元",
+      "type": "alu",
+      "role": {
+        "zh": "运算单元在整机中执行加减与移位，串起科学与国防计算的核心工作负载。"
+      },
+      "assembly": "cpu_cabinet",
+      "annotations": [
+        "arithmetic_unit_role"
+      ]
+    },
+    {
+      "id": "crt_store",
+      "name": "Williams 管存储阵列",
+      "type": "ram",
+      "role": {
+        "zh": "Williams 管存储阵列在整机中用阴极射线管屏面保存位，是磁芯普及前的主流随机存储方案。"
+      },
+      "assembly": "williams_tube",
+      "annotations": [
+        "crt_store_role"
+      ]
+    },
+    {
+      "id": "deflection_circuit",
+      "name": "偏转与读写电路",
+      "type": "circuit",
+      "role": {
+        "zh": "偏转与读写电路在整机中负责在管面上定位与刷新电荷点，读回时重写以补偿衰减。"
+      },
+      "assembly": "williams_tube",
+      "annotations": [
+        "deflection_circuit_role"
+      ]
+    },
+    {
+      "id": "tape_head",
+      "name": "磁带读写头",
+      "type": "head",
+      "role": {
+        "zh": "磁带读写头在整机中把位流写进磁带或从磁带读回，是批量作业的入口与出口。"
+      },
+      "assembly": "tape_drive",
+      "annotations": [
+        "tape_head_role"
+      ]
+    },
+    {
+      "id": "tape_reel",
+      "name": "磁带盘",
+      "type": "media",
+      "role": {
+        "zh": "磁带盘在整机中承载程序与数据磁带，一盘磁带即可装下一次作业的输入。"
+      },
+      "assembly": "tape_drive",
+      "annotations": [
+        "tape_reel_role"
+      ]
+    },
+    {
+      "id": "switch_panel",
+      "name": "拨键开关面板",
+      "type": "switch",
+      "role": {
+        "zh": "拨键开关面板在整机中用于手工置入地址与数据，是早期计算机的「键盘」。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "switch_panel_role"
+      ]
+    },
+    {
+      "id": "lamp_panel",
+      "name": "指示灯面板",
+      "type": "indicator",
+      "role": {
+        "zh": "指示灯面板在整机中以亮灭显示寄存器与状态，是操作员观察机器内部活动的窗口。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "lamp_panel_role"
+      ]
+    },
+    {
+      "id": "print_unit",
+      "name": "行式打印机构",
+      "type": "printer",
+      "role": {
+        "zh": "行式打印机构在整机中把字符整行敲在纸上，输出速度与可读性兼顾。"
+      },
+      "assembly": "printer",
+      "annotations": [
+        "print_unit_role"
+      ]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "1.0.0",
+    "system": "IBM 701",
+    "media_hint": "tape",
+    "bios_required": false,
+    "bios_guide_url": null,
+    "output_sinks": [
+      {
+        "id": "printer_out_0",
+        "surface": "terminal",
+        "type": "video",
+        "format": "text"
+      },
+      {
+        "id": "lamp_panel_0",
+        "surface": "indicator_lamps",
+        "type": "hid",
+        "format": "lamp"
+      }
+    ],
+    "input_map": {
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "escape": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-388 03线自建低模网格"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "rf_modulator"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "rf_modulator_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_rf_modulator",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.62,
+          0.6,
+          0.55,
+          1.0
+        ],
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.75
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.06,
+        0.0,
+        -0.03
+      ],
+      "max": [
+        0.06,
+        0.025,
+        0.03
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,j8J1vQAAAACPwvW8j8J1PQAAAACPwvW8j8J1Pc3MzDyPwvW8j8J1vc3MzDyPwvW8j8J1vQAAAACPwvU8j8J1PQAAAACPwvU8j8J1Pc3MzDyPwvU8j8J1vc3MzDyPwvU8AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAwAHAAYAAwAGAAIAAAAEAAcAAAAHAAMAAQACAAYAAQAGAAUA",
+      "byteLength": 168
+    }
+  ]
+}

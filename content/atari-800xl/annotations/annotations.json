@@ -1,0 +1,178 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "Atari 800XL 整机，1983 年推出的 8 位家用电脑，以 6502C 处理器与 ANTIC/GTIA/POKEY 三芯片实现 8 位时代出众的图形与声音能力，配 64KB 内存、全行程键盘与 PBI 接口，是 Atari 8 位电脑家族的普及主力。"
+    },
+    {
+      "id": "case_role",
+      "type": "role",
+      "target": "case",
+      "text": "键盘一体机箱在整机中容纳主板、键盘与卡带槽，是 Atari 800XL 的计算核心与输入设备的合体外壳。"
+    },
+    {
+      "id": "keyboard_role",
+      "type": "role",
+      "target": "keyboard",
+      "text": "全行程键盘在整机中提供字符输入与游戏控制，包含字母键与 START/SELECT/OPTION 等功能键，取代了 Atari 400 的薄膜键盘，是 Atari 800XL 的主要输入界面。"
+    },
+    {
+      "id": "cartridge_slot_role",
+      "type": "role",
+      "target": "cartridge_slot",
+      "text": "卡带槽在整机中承载 ROM 游戏与软件卡带，插入即玩，是 Atari 800XL 加载程序的主要介质入口。"
+    },
+    {
+      "id": "motherboard_role",
+      "type": "role",
+      "target": "motherboard",
+      "text": "主板在整机中承载 6502 处理器与 ANTIC/GTIA/POKEY 三颗协处理器及内存，是 Atari 800XL 图形声音能力的中枢。"
+    },
+    {
+      "id": "ports_role",
+      "type": "role",
+      "target": "ports",
+      "text": "接口面板在整机中提供两个控制器接口、PBI 并行总线接口与电源开关，双接口支持双人对战，PBI 是 800XL 新增的扩展通道。"
+    },
+    {
+      "id": "key_a_role",
+      "type": "role",
+      "target": "key_a",
+      "text": "字母键 A 在整机中输入字符 A，是 Atari 800XL 一体式键盘矩阵的一员。"
+    },
+    {
+      "id": "key_start_role",
+      "type": "role",
+      "target": "key_start",
+      "text": "START 键在整机中启动游戏或确认操作，是 Atari 800XL 功能键排的一员，与游戏机手柄文化一脉相承。"
+    },
+    {
+      "id": "key_option_role",
+      "type": "role",
+      "target": "key_option",
+      "text": "OPTION 键在整机中选择启动模式或游戏选项，是 Atari 800XL 功能键排的一员。"
+    },
+    {
+      "id": "cpu_6502_role",
+      "type": "role",
+      "target": "cpu_6502",
+      "text": "MOS 6502 处理器在整机中作为主 CPU 执行程序，1.79 MHz 主频，是 1970 年代末众多家用电脑的主力芯片。"
+    },
+    {
+      "id": "antic_chip_role",
+      "type": "role",
+      "target": "antic_chip",
+      "text": "ANTIC 图形协处理器在整机中生成显示列表与画面数据，把 CPU 从逐行绘制中解放出来，是 Atari 800XL 图形能力的引擎。"
+    },
+    {
+      "id": "gtia_chip_role",
+      "type": "role",
+      "target": "gtia_chip",
+      "text": "GTIA 彩色图形芯片在整机中为 ANTIC 生成的画面着色，提供 256 色调色板与精灵图形，是 Atari 800XL 色彩表现的核心。"
+    },
+    {
+      "id": "pokey_chip_role",
+      "type": "role",
+      "target": "pokey_chip",
+      "text": "POKEY 芯片在整机中负责四声道音频与键盘/串行 I/O，是 Atari 800XL 的声音引擎，为 8 位时代带来出色的电子音乐。"
+    },
+    {
+      "id": "ram_role",
+      "type": "role",
+      "target": "ram",
+      "text": "内存条在整机中存储运行中的程序与数据，Atari 800XL 标配 64KB，在同代 8 位家用电脑中属于主流偏上配置。"
+    },
+    {
+      "id": "joystick_port_role",
+      "type": "role",
+      "target": "joystick_port",
+      "text": "控制器接口在整机中连接操纵杆，两个接口支持双人对战，是 Atari 800XL 家庭娱乐定位的标志性设计。"
+    },
+    {
+      "id": "power_switch_role",
+      "type": "role",
+      "target": "power_switch",
+      "text": "电源开关在整机中控制主机通断电，位于接口面板一侧，是 Atari 800XL 日常操作的起点。"
+    },
+    {
+      "id": "multimedia_branch",
+      "type": "flow",
+      "target": "whole",
+      "text": "8 位多媒体支流讲解：Atari 800XL 用 ANTIC/GTIA/POKEY 三芯片在 8 位时代实现远超同侪的图形与声音，是「多媒体电脑」最早的探索，比后来的 Amiga 早了近十年。"
+    },
+    {
+      "id": "atari_2600_lineage",
+      "type": "flow",
+      "target": "whole",
+      "text": "游戏机血脉讲解：Atari 800XL 与同门 Atari 2600 游戏机共享技术血脉，把能力从「游戏」扩展到「电脑」，是「游戏机技术延伸到电脑」的典型。"
+    },
+    {
+      "id": "coprocessor_division",
+      "type": "flow",
+      "target": "whole",
+      "text": "协处理器分工讲解：ANTIC 管图形、GTIA 管色彩、POKEY 管声音与 I/O，三芯片分工协作，是「专用芯片承担图形声音」思路的早期实践，预告了后来的 GPU 与声卡。"
+    },
+    {
+      "id": "atari_glory",
+      "type": "flow",
+      "target": "whole",
+      "text": "雅达利荣光讲解：Atari 800XL 与 Atari 2600 共同构成 Atari 的 8 位时代荣光，是「雅达利」品牌在电脑领域与游戏机领域的双重代表。"
+    },
+    {
+      "id": "all_in_one_case",
+      "type": "flow",
+      "target": "case",
+      "text": "一体机箱讲解：键盘与主机合为一体，顶部留卡带槽，插上卡带即可游玩，是 1970 年代末家用电脑「即插即玩」思路的代表。"
+    },
+    {
+      "id": "full_stroke_keyboard",
+      "type": "flow",
+      "target": "keyboard",
+      "text": "全行程键盘讲解：800XL 改用全行程键盘，取代 Atari 400 的薄膜键盘，输入手感接近传统打字机，是它面向家庭与教育市场的重要升级。"
+    },
+    {
+      "id": "cartridge_media",
+      "type": "flow",
+      "target": "cartridge_slot",
+      "text": "卡带介质讲解：ROM 卡带即插即玩、加载瞬时完成，是家用游戏与教育软件的主流载体，也延续了 Atari 2600 的卡带生态。"
+    },
+    {
+      "id": "chipset_trio",
+      "type": "flow",
+      "target": "motherboard",
+      "text": "三芯片组讲解：ANTIC、GTIA、POKEY 三颗专用芯片把图形与声音从 CPU 中解放，让 1.79 MHz 的 6502 也能驱动出色的多媒体画面。"
+    },
+    {
+      "id": "cpu_6502_arch",
+      "type": "flow",
+      "target": "cpu_6502",
+      "text": "6502 架构讲解：MOS 6502 拥有 8 位数据总线与 16 位地址总线，指令集精简高效，是 Apple II、Commodore、Atari 等众多经典机型的心脏。"
+    },
+    {
+      "id": "display_list",
+      "type": "flow",
+      "target": "antic_chip",
+      "text": "显示列表讲解：ANTIC 通过显示列表指令流自主生成画面数据，CPU 只需少量配合，是现代 GPU 自主绘制的思想源头。"
+    },
+    {
+      "id": "color_palette",
+      "type": "flow",
+      "target": "gtia_chip",
+      "text": "调色板讲解：GTIA 提供 256 色调色板与精灵图形支持，让 Atari 800XL 在 8 位时代拥有出色的色彩表现力。"
+    },
+    {
+      "id": "four_channel_audio",
+      "type": "flow",
+      "target": "pokey_chip",
+      "text": "四声道音频讲解：POKEY 提供四声道可编程音源，早期电脑音乐与游戏音效因此极具辨识度，是 8 位时代的声音标杆。"
+    },
+    {
+      "id": "two_controller_ports",
+      "type": "flow",
+      "target": "ports",
+      "text": "双控制器接口讲解：Atari 800XL 提供两个手柄接口，支持双人对战，在控制成本的同时保留了 Atari 家庭娱乐的核心体验。"
+    }
+  ]
+}

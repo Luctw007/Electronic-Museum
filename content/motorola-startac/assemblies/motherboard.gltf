@@ -1,0 +1,93 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-383-C original real mesh"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "motherboard"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "motherboard_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "motherboard_mat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.18,
+          0.19,
+          0.21,
+          1.0
+        ],
+        "metallicFactor": 0.35,
+        "roughnessFactor": 0.55
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.021,
+        0.01,
+        -0.004
+      ],
+      "max": [
+        0.021,
+        0.088,
+        0.005
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 192,
+      "byteLength": 144,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,MQisvArXIzxvEoO7MQisPArXIzxvEoO7MQisPFg5tD1vEoO7MQisvFg5tD1vEoO7MQisvArXIzxvEoM7MQisPArXIzxvEoM7MQisPFg5tD1vEoM7MQisvFg5tD1vEoM7bxIDvI/CdT1vEoM7bxIDPI/CdT1vEoM7bxIDPHe+nz1vEoM7bxIDvHe+nz1vEoM7bxIDvI/CdT0K16M7bxIDPI/CdT0K16M7bxIDPHe+nz0K16M7bxIDvHe+nz0K16M7AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAQACAAYAAQAGAAUAAgADAAcAAgAHAAYAAwAAAAQAAwAEAAcACAAKAAkACAALAAoADAANAA4ADAAOAA8ACAAJAA0ACAANAAwACQAKAA4ACQAOAA0ACgALAA8ACgAPAA4ACwAIAAwACwAMAA8A",
+      "byteLength": 336
+    }
+  ]
+}

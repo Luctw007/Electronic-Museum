@@ -1,0 +1,93 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-383-C original real mesh"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "keypad"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "keypad_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "keypad_mat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.18,
+          0.19,
+          0.21,
+          1.0
+        ],
+        "metallicFactor": 0.35,
+        "roughnessFactor": 0.55
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.022,
+        0.012,
+        0.008
+      ],
+      "max": [
+        0.022,
+        0.06,
+        0.013
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 192,
+      "byteLength": 144,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,WDm0vKabRDxvEgM8WDm0PKabRDxvEgM8WDm0PI/CdT1vEgM8WDm0vI/CdT1vEgM8WDm0vKabRDxYOTQ8WDm0PKabRDxYOTQ8WDm0PI/CdT1YOTQ8WDm0vI/CdT1YOTQ8vHSTvEJgZTxYOTQ8vHSTPEJgZTxYOTQ8vHSTPEJg5TxYOTQ8vHSTvEJg5TxYOTQ8vHSTvEJgZTz0/VQ8vHSTPEJgZTz0/VQ8vHSTPEJg5Tz0/VQ8vHSTvEJg5Tz0/VQ8AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAQACAAYAAQAGAAUAAgADAAcAAgAHAAYAAwAAAAQAAwAEAAcACAAKAAkACAALAAoADAANAA4ADAAOAA8ACAAJAA0ACAANAAwACQAKAA4ACQAOAA0ACgALAA8ACgAPAA4ACwAIAAwACwAMAA8A",
+      "byteLength": 336
+    }
+  ]
+}

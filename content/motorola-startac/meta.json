@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "id": "motorola-startac",
+    "name": {
+      "zh": "Motorola StarTAC",
+      "en": "Motorola StarTAC"
+    },
+    "intro": {
+      "zh": "Motorola StarTAC 是 1996 年推出的首台翻盖（clamshell）手机，以约 88 克的整机重量把手机从「砖头」推进到可以放进口袋的形态，是手机设计史上承上启下的标志性机型。",
+      "en": "The Motorola StarTAC (1996) was the first clamshell mobile phone, weighing around 88 grams and turning the handset from a brick into a pocketable object."
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1996,
+    "manufacturer": "Motorola",
+    "category": "mobile-phone",
+    "description": "Motorola StarTAC（1996），GSM 功能机：翻盖（clamshell）形态、约 88 克、单色点阵 LCD、数字键盘、可拆卸电池。演示向（无成熟模拟器，emulator=none），翻盖开合以装配动画承载。",
+    "authors": [
+      {
+        "name": "TASK-383-C 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Motorola StarTAC",
+        "url": "https://en.wikipedia.org/wiki/Motorola_StarTAC",
+        "license": "cc",
+        "accessed_at": "2026-12-10"
+      },
+      {
+        "type": "documentation",
+        "title": "Computer History Museum — Motorola",
+        "url": "https://www.computerhistory.org/",
+        "license": "visual_reference_only",
+        "accessed_at": "2026-12-10"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "Motorola StarTAC 整机，1996 年推出的首台翻盖手机：上盖合上时是一片可以放进口袋的薄片，翻开后上盖成为听筒、下机身露出键盘与屏幕，是手机从「砖头」走向「随身」的转折点。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": null,
+      "children": [
+        "upper_cover",
+        "lower_body",
+        "hinge",
+        "keypad",
+        "display",
+        "motherboard",
+        "battery"
+      ],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "clamshell_form",
+        "pocket_size",
+        "form_genealogy"
+      ]
+    },
+    {
+      "id": "upper_cover",
+      "name": "上盖（含听筒）",
+      "role": {
+        "zh": "上盖在整机中通过铰链扣在下机身上，合上时盖住键盘与屏幕，翻开后露出听筒，是「翻盖」这一形态最直接的物证。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "cover_shell",
+        "earpiece"
+      ],
+      "annotations": [
+        "upper_cover_role",
+        "clamshell_form"
+      ],
+      "mesh_ref": "assemblies/upper_cover.gltf"
+    },
+    {
+      "id": "lower_body",
+      "name": "下机身",
+      "role": {
+        "zh": "下机身在整机中承载键盘、主板与电池，是整机的主体结构，合盖时与上盖扣合成一个可放进口袋的薄片。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "body_shell",
+        "microphone",
+        "sim_slot"
+      ],
+      "annotations": [
+        "lower_body_role",
+        "sim_identity"
+      ],
+      "mesh_ref": "assemblies/lower_body.gltf"
+    },
+    {
+      "id": "hinge",
+      "name": "翻盖铰链",
+      "role": {
+        "zh": "铰链在整机中连接上盖与下机身，是翻盖开合的唯一运动副，也是这台机器「一开即用、一合即走」的机械核心。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "hinge_barrel",
+        "hinge_pin"
+      ],
+      "annotations": [
+        "hinge_role",
+        "flip_mechanism"
+      ],
+      "mesh_ref": "assemblies/hinge.gltf"
+    },
+    {
+      "id": "keypad",
+      "name": "键盘",
+      "role": {
+        "zh": "键盘在整机中位于下机身正面，提供数字、通话与导航键，是 GSM 功能机的标准输入面。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "key_matrix",
+        "nav_key"
+      ],
+      "annotations": [
+        "keypad_role",
+        "one_hand_use"
+      ],
+      "mesh_ref": "assemblies/keypad.gltf"
+    },
+    {
+      "id": "display",
+      "name": "显示模块",
+      "role": {
+        "zh": "显示模块在整机中嵌于下机身上部，以单色点阵 LCD 显示号码、信号与菜单，是用户读取状态的第一界面。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "lcd_panel",
+        "lcd_bezel"
+      ],
+      "annotations": [
+        "display_role",
+        "text_ui",
+        "lcd_vs_crt"
+      ],
+      "mesh_ref": "assemblies/display.gltf"
+    },
+    {
+      "id": "motherboard",
+      "name": "主板（基带与射频）",
+      "role": {
+        "zh": "主板在整机中承载基带处理器、射频电路与天线触点，是这台手机完成入网、鉴权与通话的运算与通信中枢。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "baseband_ic",
+        "rf_section",
+        "antenna_stub"
+      ],
+      "annotations": [
+        "motherboard_role",
+        "gsm_link"
+      ],
+      "mesh_ref": "assemblies/motherboard.gltf"
+    },
+    {
+      "id": "battery",
+      "name": "电池",
+      "role": {
+        "zh": "电池在整机中贴于下机身背面，为整机提供通话与待机所需的电能，也是功能机「可换电池」使用方式的前提。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "battery_cell",
+        "battery_contacts"
+      ],
+      "annotations": [
+        "battery_role",
+        "battery_life"
+      ],
+      "mesh_ref": "assemblies/battery.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "cover_shell",
+      "name": "上盖外壳",
+      "type": "cover",
+      "role": {
+        "zh": "上盖外壳在整机中构成翻盖的外表面，内衬听筒与走线，翻合时承受主要的机械磨损。"
+      },
+      "assembly": "upper_cover",
+      "annotations": [
+        "cover_shell_role"
+      ]
+    },
+    {
+      "id": "earpiece",
+      "name": "听筒",
+      "type": "speaker",
+      "role": {
+        "zh": "听筒在整机中位于上盖内侧顶端，通话时贴耳输出对方声音，是「翻盖打开即接听」的落点。"
+      },
+      "assembly": "upper_cover",
+      "annotations": [
+        "earpiece_role"
+      ]
+    },
+    {
+      "id": "body_shell",
+      "name": "下机身外壳",
+      "type": "cover",
+      "role": {
+        "zh": "下机身外壳在整机中构成主体框架，正面开口容纳键盘与屏幕，背面扣住电池仓。"
+      },
+      "assembly": "lower_body",
+      "annotations": [
+        "body_shell_role"
+      ]
+    },
+    {
+      "id": "microphone",
+      "name": "话筒",
+      "type": "mic",
+      "role": {
+        "zh": "话筒在整机中位于下机身下端，把用户语音转为电信号送入基带，与上盖听筒构成完整话路。"
+      },
+      "assembly": "lower_body",
+      "annotations": [
+        "microphone_role"
+      ]
+    },
+    {
+      "id": "sim_slot",
+      "name": "SIM 卡座",
+      "type": "slot",
+      "role": {
+        "zh": "SIM 卡座在整机中位于电池仓内侧，插入运营商卡片后手机才具备入网身份（卡型按功能机口径）。"
+      },
+      "assembly": "lower_body",
+      "annotations": [
+        "sim_slot_role"
+      ]
+    },
+    {
+      "id": "hinge_barrel",
+      "name": "铰链筒",
+      "type": "hinge",
+      "role": {
+        "zh": "铰链筒在整机中横贯上下盖结合处，内部走柔性排线，翻盖的每一次开合都由它承担。"
+      },
+      "assembly": "hinge",
+      "annotations": [
+        "hinge_barrel_role"
+      ]
+    },
+    {
+      "id": "hinge_pin",
+      "name": "铰链轴",
+      "type": "hinge",
+      "role": {
+        "zh": "铰链轴在整机中穿过铰链筒，提供转动轴心与阻尼，决定翻盖「弹开」与「停住」的手感。"
+      },
+      "assembly": "hinge",
+      "annotations": [
+        "hinge_pin_role"
+      ]
+    },
+    {
+      "id": "key_matrix",
+      "name": "按键矩阵",
+      "type": "keypad",
+      "role": {
+        "zh": "按键矩阵在整机中排列数字与功能键，以行列扫描方式把按键动作送入基带。"
+      },
+      "assembly": "keypad",
+      "annotations": [
+        "key_matrix_role"
+      ]
+    },
+    {
+      "id": "nav_key",
+      "name": "导航键",
+      "type": "keypad",
+      "role": {
+        "zh": "导航键在整机中位于键盘上部，用于翻阅菜单与电话簿，是单色屏时代的主要交互手段。"
+      },
+      "assembly": "keypad",
+      "annotations": [
+        "nav_key_role"
+      ]
+    },
+    {
+      "id": "lcd_panel",
+      "name": "单色 LCD 屏",
+      "type": "display",
+      "role": {
+        "zh": "液晶屏在整机中提供号码、信号格与菜单的显示，尺寸与分辨率按功能机口径核定。"
+      },
+      "assembly": "display",
+      "annotations": [
+        "lcd_panel_role"
+      ]
+    },
+    {
+      "id": "lcd_bezel",
+      "name": "屏框",
+      "type": "bezel",
+      "role": {
+        "zh": "屏框在整机中包住液晶屏四周，遮住排线与背光结构，也是上盖合下时的第一接触面。"
+      },
+      "assembly": "display",
+      "annotations": [
+        "lcd_bezel_role"
+      ]
+    },
+    {
+      "id": "baseband_ic",
+      "name": "基带处理器",
+      "type": "ic",
+      "role": {
+        "zh": "基带处理器在整机中执行 GSM 协议栈与语音编解码，是这台手机能被网络识别为终端的核心芯片。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "baseband_ic_role"
+      ]
+    },
+    {
+      "id": "rf_section",
+      "name": "射频电路",
+      "type": "rf",
+      "role": {
+        "zh": "射频电路在整机中完成收发调制与功率放大，把基带的数字信号变成天线上的电磁波。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "rf_section_role"
+      ]
+    },
+    {
+      "id": "antenna_stub",
+      "name": "天线",
+      "type": "antenna",
+      "role": {
+        "zh": "天线在整机中位于下机身背部上端，负责电磁波收发，其位置与握持方式直接影响通话质量。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "antenna_stub_role"
+      ]
+    },
+    {
+      "id": "battery_cell",
+      "name": "电池电芯",
+      "type": "power",
+      "role": {
+        "zh": "电芯在整机中储存电能，按功能机口径为可拆卸锂离子或镍氢电池。"
+      },
+      "assembly": "battery",
+      "annotations": [
+        "battery_cell_role"
+      ]
+    },
+    {
+      "id": "battery_contacts",
+      "name": "电池触点",
+      "type": "connector",
+      "role": {
+        "zh": "触点在整机中把电芯与主板连接，扣上电池即接通供电，是换电池这一使用方式的关键接口。"
+      },
+      "assembly": "battery",
+      "annotations": [
+        "battery_contacts_role"
+      ]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "1.0.0",
+    "system": "Motorola StarTAC",
+    "media_hint": "none",
+    "bios_required": false,
+    "bios_guide_url": null,
+    "output_sinks": [
+      {
+        "id": "lcd_0",
+        "surface": "handheld_lcd",
+        "type": "video",
+        "format": "text"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm16"
+      }
+    ],
+    "input_map": {
+      "power": {
+        "map": "keyboard",
+        "key": "KEY_POWER"
+      },
+      "call": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "end": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      },
+      "up": {
+        "map": "keyboard",
+        "key": "KEY_UP"
+      },
+      "down": {
+        "map": "keyboard",
+        "key": "KEY_DOWN"
+      },
+      "left": {
+        "map": "keyboard",
+        "key": "KEY_LEFT"
+      },
+      "right": {
+        "map": "keyboard",
+        "key": "KEY_RIGHT"
+      },
+      "digit_0": {
+        "map": "keyboard",
+        "key": "KEY_0"
+      },
+      "digit_1": {
+        "map": "keyboard",
+        "key": "KEY_1"
+      },
+      "digit_5": {
+        "map": "keyboard",
+        "key": "KEY_5"
+      },
+      "menu": {
+        "map": "keyboard",
+        "key": "KEY_MENU"
+      },
+      "flip_open": {
+        "map": "keyboard",
+        "key": "KEY_F1"
+      }
+    }
+  }
+}

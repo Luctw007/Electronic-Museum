@@ -1,0 +1,44 @@
+{
+  "emulator": "caprice32",
+  "version": "需核实",
+  "system": "Amstrad CPC 464",
+  "media_hint": "tape",
+  "bios_required": true,
+  "bios_guide_url": "需自备 Locomotive BASIC 与系统 ROM，本包不随附",
+  "output_sinks": [
+    {
+      "id": "external_crt_0",
+      "surface": "external_crt",
+      "type": "video",
+      "format": "rgb"
+    },
+    {
+      "id": "speaker_0",
+      "surface": "speaker",
+      "type": "audio",
+      "format": "pcm16"
+    }
+  ],
+  "input_map": {
+    "power": {
+      "map": "keyboard",
+      "key": "KEY_POWER"
+    },
+    "reset": {
+      "map": "keyboard",
+      "key": "KEY_RESET"
+    },
+    "enter": {
+      "map": "keyboard",
+      "key": "KEY_ENTER"
+    },
+    "space": {
+      "map": "keyboard",
+      "key": "KEY_SPACE"
+    },
+    "escape": {
+      "map": "keyboard",
+      "key": "KEY_ESCAPE"
+    }
+  }
+}

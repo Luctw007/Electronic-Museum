@@ -1,0 +1,32 @@
+{
+  "emulator": "none",
+  "version": "1.0.0",
+  "system": "IBM 701",
+  "media_hint": "tape",
+  "bios_required": false,
+  "bios_guide_url": null,
+  "output_sinks": [
+    {
+      "id": "printer_out_0",
+      "surface": "terminal",
+      "type": "video",
+      "format": "text"
+    },
+    {
+      "id": "lamp_panel_0",
+      "surface": "indicator_lamps",
+      "type": "hid",
+      "format": "lamp"
+    }
+  ],
+  "input_map": {
+    "enter": {
+      "map": "keyboard",
+      "key": "KEY_ENTER"
+    },
+    "escape": {
+      "map": "keyboard",
+      "key": "KEY_ESCAPE"
+    }
+  }
+}

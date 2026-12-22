@@ -1,0 +1,216 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-393 03线自建低模网格"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "printer"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "printer_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_printer",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6,
+          0.58,
+          0.52,
+          1.0
+        ],
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.78
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.62,
+        0.0,
+        -0.4
+      ],
+      "max": [
+        0.62,
+        0.98,
+        0.4
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.54,
+        0.98,
+        -0.3
+      ],
+      "max": [
+        0.54,
+        1.1,
+        0.3
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        0.8099999999999999,
+        -0.32
+      ],
+      "max": [
+        0.5,
+        1.0899999999999999,
+        -0.03999999999999998
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        0.88,
+        0.4
+      ],
+      "max": [
+        0.5,
+        0.95,
+        0.78
+      ]
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 192,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 144,
+      "byteLength": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 480,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 408,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,UrgevwAAAADNzMy+UrgePwAAAADNzMy+UrgeP0jhej/NzMy+Urgev0jhej/NzMy+UrgevwAAAADNzMw+UrgePwAAAADNzMw+UrgeP0jhej/NzMw+Urgev0jhej/NzMw+cT0Kv0jhej+amZm+cT0KP0jhej+amZm+cT0KP83MjD+amZm+cT0Kv83MjD+amZm+cT0Kv0jhej+amZk+cT0KP0jhej+amZk+cT0KP83MjD+amZk+cT0Kv83MjD+amZk+AAAAvx+Fiz/sUTi+AAAAPx+Fiz/sUTi+AAAAv4IeiT+uR+G9AAAAP4IeiT+uR+G9AAAAv1yPgj+ZqnC9AAAAP1yPgj+ZqnC9AAAAvzMzcz8K1yO9AAAAPzMzcz8K1yO9AAAAv65HYT+ZqnC9AAAAP65HYT+ZqnC9AAAAv2IpVD+uR+G9AAAAP2IpVD+uR+G9AAAAvylcTz/sUTi+AAAAPylcTz/sUTi+AAAAv2IpVD8AAIC+AAAAP2IpVD8AAIC+AAAAv65HYT+YPJq+AAAAP65HYT+YPJq+AAAAvzMzcz8K16O+AAAAPzMzcz8K16O+AAAAv1yPgj+YPJq+AAAAP1yPgj+YPJq+AAAAv4IeiT8AAIC+AAAAP4IeiT8AAIC+AAAAv65HYT/NzMw+AAAAP65HYT/NzMw+AAAAPzMzcz/NzMw+AAAAvzMzcz/NzMw+AAAAv65HYT8Urkc/AAAAP65HYT8Urkc/AAAAPzMzcz8Urkc/AAAAvzMzcz8Urkc/AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAwAHAAYAAwAGAAIAAAAEAAcAAAAHAAMAAQACAAYAAQAGAAUACAAKAAkACAALAAoADAANAA4ADAAOAA8ACAAJAA0ACAANAAwACwAPAA4ACwAOAAoACAAMAA8ACAAPAAsACQAKAA4ACQAOAA0AEAASABMAEAATABEAEgAUABUAEgAVABMAFAAWABcAFAAXABUAFgAYABkAFgAZABcAGAAaABsAGAAbABkAGgAcAB0AGgAdABsAHAAeAB8AHAAfAB0AHgAgACEAHgAhAB8AIAAiACMAIAAjACEAIgAkACUAIgAlACMAJAAmACcAJAAnACUAJgAQABEAJgARACcAEAASABQAEQAVABMAEAAUABYAEQAXABUAEAAWABgAEQAZABcAEAAYABoAEQAbABkAEAAaABwAEQAdABsAEAAcAB4AEQAfAB0AEAAeACAAEQAhAB8AEAAgACIAEQAjACEAEAAiACQAEQAlACMAEAAkACYAEQAnACUAKAAqACkAKAArACoALAAtAC4ALAAuAC8AKAApAC0AKAAtACwAKwAvAC4AKwAuACoAKAAsAC8AKAAvACsAKQAqAC4AKQAuAC0A",
+      "byteLength": 1056
+    }
+  ]
+}

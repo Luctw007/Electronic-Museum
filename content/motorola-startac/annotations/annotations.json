@@ -1,0 +1,208 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "Motorola StarTAC 整机，1996 年推出的首台翻盖手机：上盖合上时是一片可以放进口袋的薄片，翻开后上盖成为听筒、下机身露出键盘与屏幕，是手机从「砖头」走向「随身」的转折点。"
+    },
+    {
+      "id": "upper_cover_role",
+      "type": "role",
+      "target": "upper_cover",
+      "text": "上盖在整机中通过铰链扣在下机身上，合上时盖住键盘与屏幕，翻开后露出听筒，是「翻盖」这一形态最直接的物证。"
+    },
+    {
+      "id": "lower_body_role",
+      "type": "role",
+      "target": "lower_body",
+      "text": "下机身在整机中承载键盘、主板与电池，是整机的主体结构，合盖时与上盖扣合成一个可放进口袋的薄片。"
+    },
+    {
+      "id": "hinge_role",
+      "type": "role",
+      "target": "hinge",
+      "text": "铰链在整机中连接上盖与下机身，是翻盖开合的唯一运动副，也是这台机器「一开即用、一合即走」的机械核心。"
+    },
+    {
+      "id": "keypad_role",
+      "type": "role",
+      "target": "keypad",
+      "text": "键盘在整机中位于下机身正面，提供数字、通话与导航键，是 GSM 功能机的标准输入面。"
+    },
+    {
+      "id": "display_role",
+      "type": "role",
+      "target": "display",
+      "text": "显示模块在整机中嵌于下机身上部，以单色点阵 LCD 显示号码、信号与菜单，是用户读取状态的第一界面。"
+    },
+    {
+      "id": "motherboard_role",
+      "type": "role",
+      "target": "motherboard",
+      "text": "主板在整机中承载基带处理器、射频电路与天线触点，是这台手机完成入网、鉴权与通话的运算与通信中枢。"
+    },
+    {
+      "id": "battery_role",
+      "type": "role",
+      "target": "battery",
+      "text": "电池在整机中贴于下机身背面，为整机提供通话与待机所需的电能，也是功能机「可换电池」使用方式的前提。"
+    },
+    {
+      "id": "cover_shell_role",
+      "type": "role",
+      "target": "cover_shell",
+      "text": "上盖外壳在整机中构成翻盖的外表面，内衬听筒与走线，翻合时承受主要的机械磨损。"
+    },
+    {
+      "id": "earpiece_role",
+      "type": "role",
+      "target": "earpiece",
+      "text": "听筒在整机中位于上盖内侧顶端，通话时贴耳输出对方声音，是「翻盖打开即接听」的落点。"
+    },
+    {
+      "id": "body_shell_role",
+      "type": "role",
+      "target": "body_shell",
+      "text": "下机身外壳在整机中构成主体框架，正面开口容纳键盘与屏幕，背面扣住电池仓。"
+    },
+    {
+      "id": "microphone_role",
+      "type": "role",
+      "target": "microphone",
+      "text": "话筒在整机中位于下机身下端，把用户语音转为电信号送入基带，与上盖听筒构成完整话路。"
+    },
+    {
+      "id": "sim_slot_role",
+      "type": "role",
+      "target": "sim_slot",
+      "text": "SIM 卡座在整机中位于电池仓内侧，插入运营商卡片后手机才具备入网身份（卡型按功能机口径）。"
+    },
+    {
+      "id": "hinge_barrel_role",
+      "type": "role",
+      "target": "hinge_barrel",
+      "text": "铰链筒在整机中横贯上下盖结合处，内部走柔性排线，翻盖的每一次开合都由它承担。"
+    },
+    {
+      "id": "hinge_pin_role",
+      "type": "role",
+      "target": "hinge_pin",
+      "text": "铰链轴在整机中穿过铰链筒，提供转动轴心与阻尼，决定翻盖「弹开」与「停住」的手感。"
+    },
+    {
+      "id": "key_matrix_role",
+      "type": "role",
+      "target": "key_matrix",
+      "text": "按键矩阵在整机中排列数字与功能键，以行列扫描方式把按键动作送入基带。"
+    },
+    {
+      "id": "nav_key_role",
+      "type": "role",
+      "target": "nav_key",
+      "text": "导航键在整机中位于键盘上部，用于翻阅菜单与电话簿，是单色屏时代的主要交互手段。"
+    },
+    {
+      "id": "lcd_panel_role",
+      "type": "role",
+      "target": "lcd_panel",
+      "text": "液晶屏在整机中提供号码、信号格与菜单的显示，尺寸与分辨率按功能机口径核定。"
+    },
+    {
+      "id": "lcd_bezel_role",
+      "type": "role",
+      "target": "lcd_bezel",
+      "text": "屏框在整机中包住液晶屏四周，遮住排线与背光结构，也是上盖合下时的第一接触面。"
+    },
+    {
+      "id": "baseband_ic_role",
+      "type": "role",
+      "target": "baseband_ic",
+      "text": "基带处理器在整机中执行 GSM 协议栈与语音编解码，是这台手机能被网络识别为终端的核心芯片。"
+    },
+    {
+      "id": "rf_section_role",
+      "type": "role",
+      "target": "rf_section",
+      "text": "射频电路在整机中完成收发调制与功率放大，把基带的数字信号变成天线上的电磁波。"
+    },
+    {
+      "id": "antenna_stub_role",
+      "type": "role",
+      "target": "antenna_stub",
+      "text": "天线在整机中位于下机身背部上端，负责电磁波收发，其位置与握持方式直接影响通话质量。"
+    },
+    {
+      "id": "battery_cell_role",
+      "type": "role",
+      "target": "battery_cell",
+      "text": "电芯在整机中储存电能，按功能机口径为可拆卸锂离子或镍氢电池。"
+    },
+    {
+      "id": "battery_contacts_role",
+      "type": "role",
+      "target": "battery_contacts",
+      "text": "触点在整机中把电芯与主板连接，扣上电池即接通供电，是换电池这一使用方式的关键接口。"
+    },
+    {
+      "id": "clamshell_form",
+      "type": "flow",
+      "target": "whole",
+      "text": "翻盖形态讲解：合上时只是一片可以放进口袋的薄片，翻开后上盖变成听筒、下机身露出键盘与屏幕。StarTAC 用一套纯机械的铰链把「便携」与「可用」同时解决，是翻盖手机这一形态的起点。"
+    },
+    {
+      "id": "flip_mechanism",
+      "type": "flow",
+      "target": "hinge",
+      "text": "开合机构讲解：铰链筒内走柔性排线，铰链轴提供转动与阻尼。翻盖的每一次开合都要同时满足「单手能掰开」「合上不松脱」「排线不折断」三项要求，这是功能机时代最典型的机构设计题。"
+    },
+    {
+      "id": "text_ui",
+      "type": "flow",
+      "target": "display",
+      "text": "字符界面讲解：单色点阵屏只显示号码、信号格与几行菜单，用户靠导航键在层级菜单里逐级选择。屏幕越小，交互设计越要克制，这是功能机 UI 的基本约束。"
+    },
+    {
+      "id": "gsm_link",
+      "type": "flow",
+      "target": "motherboard",
+      "text": "入网与通话讲解：开机后基带搜索基站、完成鉴权，射频电路把语音编码送上电磁波；一条通话链路要经过基带、射频、天线三个环节，任一环节失效都表现为「无信号」。"
+    },
+    {
+      "id": "one_hand_use",
+      "type": "flow",
+      "target": "keypad",
+      "text": "单手操作讲解：数字键居中、导航键靠上，用户拇指即可完成拨号与查电话簿。翻盖机把「一手握持、一手空出」当作默认使用姿势，键盘布局因此与今天的触屏机完全不同。"
+    },
+    {
+      "id": "battery_life",
+      "type": "flow",
+      "target": "battery",
+      "text": "续航与换电讲解：功能机以「一块电池用几天」为设计目标，电池可拆可换，出门带一块备用电池即可延长使用。这一使用习惯在智能机时代被充电宝取代，但仍是功能机的标志性体验。"
+    },
+    {
+      "id": "pocket_size",
+      "type": "flow",
+      "target": "whole",
+      "text": "口袋尺寸讲解：约 88 克的整机与合盖后的薄片形态，让手机第一次真正成为「随身携带」的物品，而不是需要专门提包的电话。"
+    },
+    {
+      "id": "form_genealogy",
+      "type": "flow",
+      "target": "whole",
+      "text": "形态谱系讲解：上承 1983 年 DynaTAC 的「砖头」，下启 2000 年代翻盖机的黄金期。Motorola 用「形态创新」在手机史上留下两个节点，StarTAC 是其中承上启下的那一个。"
+    },
+    {
+      "id": "lcd_vs_crt",
+      "type": "flow",
+      "target": "display",
+      "text": "显示技术讲解：从显像管到液晶，屏幕从「占满机身的玻璃管」变成「几行字符的薄片」，这一变化才让手机把屏幕装进口袋成为可能。"
+    },
+    {
+      "id": "sim_identity",
+      "type": "flow",
+      "target": "lower_body",
+      "text": "SIM 与身份讲解：SIM 卡把用户身份与号码从机器里剥离出来，换机不换号从此成为可能，这是移动通信走向个人化的一步。"
+    }
+  ]
+}

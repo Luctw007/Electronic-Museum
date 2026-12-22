@@ -1,0 +1,298 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-393 03线自建低模网格"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "tape_drive"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tape_drive_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 6
+          },
+          "indices": 7,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 8
+          },
+          "indices": 9,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 10
+          },
+          "indices": 11,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_tape_drive",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6,
+          0.58,
+          0.52,
+          1.0
+        ],
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.78
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.78,
+        0.0,
+        -0.38
+      ],
+      "max": [
+        -0.04,
+        1.45,
+        0.38
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        0.04,
+        0.0,
+        -0.38
+      ],
+      "max": [
+        0.78,
+        1.45,
+        0.38
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        -0.62,
+        0.72,
+        0.35
+      ],
+      "max": [
+        -0.21999999999999997,
+        1.12,
+        0.41000000000000003
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        -0.62,
+        0.24,
+        0.35
+      ],
+      "max": [
+        -0.21999999999999997,
+        0.64,
+        0.41000000000000003
+      ]
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        0.21999999999999997,
+        0.72,
+        0.35
+      ],
+      "max": [
+        0.62,
+        1.12,
+        0.41000000000000003
+      ]
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        0.21999999999999997,
+        0.24,
+        0.35
+      ],
+      "max": [
+        0.62,
+        0.64,
+        0.41000000000000003
+      ]
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 192,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 144,
+      "byteLength": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 480,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 408,
+      "byteLength": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 768,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 672,
+      "byteLength": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1056,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 936,
+      "byteLength": 264,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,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MAAyADMAMAAzADEAMgA0ADUAMgA1ADMANAA2ADcANAA3ADUANgA4ADkANgA5ADcAOAA6ADsAOAA7ADkAOgA8AD0AOgA9ADsAPAA+AD8APAA/AD0APgAoACkAPgApAD8AKAAqACwAKQAtACsAKAAsAC4AKQAvAC0AKAAuADAAKQAxAC8AKAAwADIAKQAzADEAKAAyADQAKQA1ADMAKAA0ADYAKQA3ADUAKAA2ADgAKQA5ADcAKAA4ADoAKQA7ADkAKAA6ADwAKQA9ADsAKAA8AD4AKQA/AD0AQABCAEMAQABDAEEAQgBEAEUAQgBFAEMARABGAEcARABHAEUARgBIAEkARgBJAEcASABKAEsASABLAEkASgBMAE0ASgBNAEsATABOAE8ATABPAE0ATgBQAFEATgBRAE8AUABSAFMAUABTAFEAUgBUAFUAUgBVAFMAVABWAFcAVABXAFUAVgBAAEEAVgBBAFcAQABCAEQAQQBFAEMAQABEAEYAQQBHAEUAQABGAEgAQQBJAEcAQABIAEoAQQBLAEkAQABKAEwAQQBNAEsAQABMAE4AQQBPAE0AQABOAFAAQQBRAE8AQABQAFIAQQBTAFEAQABSAFQAQQBVAFMAQABUAFYAQQBXAFUAWABaAFsAWABbAFkAWgBcAF0AWgBdAFsAXABeAF8AXABfAF0AXgBgAGEAXgBhAF8AYABiAGMAYABjAGEAYgBkAGUAYgBlAGMAZABmAGcAZABnAGUAZgBoAGkAZgBpAGcAaABqAGsAaABrAGkAagBsAG0AagBtAGsAbABuAG8AbABvAG0AbgBYAFkAbgBZAG8AWABaAFwAWQBdAFsAWABcAF4AWQBfAF0AWABeAGAAWQBhAF8AWABgAGIAWQBjAGEAWABiAGQAWQBlAGMAWABkAGYAWQBnAGUAWABmAGgAWQBpAGcAWABoAGoAWQBrAGkAWABqAGwAWQBtAGsAWABsAG4AWQBvAG0A",
+      "byteLength": 2544
+    }
+  ]
+}

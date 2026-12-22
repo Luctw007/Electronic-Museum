@@ -1,0 +1,72 @@
+{
+  "emulator": "none",
+  "version": "1.0.0",
+  "system": "Motorola StarTAC",
+  "media_hint": "none",
+  "bios_required": false,
+  "bios_guide_url": null,
+  "output_sinks": [
+    {
+      "id": "lcd_0",
+      "surface": "handheld_lcd",
+      "type": "video",
+      "format": "text"
+    },
+    {
+      "id": "speaker_0",
+      "surface": "speaker",
+      "type": "audio",
+      "format": "pcm16"
+    }
+  ],
+  "input_map": {
+    "power": {
+      "map": "keyboard",
+      "key": "KEY_POWER"
+    },
+    "call": {
+      "map": "keyboard",
+      "key": "KEY_ENTER"
+    },
+    "end": {
+      "map": "keyboard",
+      "key": "KEY_ESCAPE"
+    },
+    "up": {
+      "map": "keyboard",
+      "key": "KEY_UP"
+    },
+    "down": {
+      "map": "keyboard",
+      "key": "KEY_DOWN"
+    },
+    "left": {
+      "map": "keyboard",
+      "key": "KEY_LEFT"
+    },
+    "right": {
+      "map": "keyboard",
+      "key": "KEY_RIGHT"
+    },
+    "digit_0": {
+      "map": "keyboard",
+      "key": "KEY_0"
+    },
+    "digit_1": {
+      "map": "keyboard",
+      "key": "KEY_1"
+    },
+    "digit_5": {
+      "map": "keyboard",
+      "key": "KEY_5"
+    },
+    "menu": {
+      "map": "keyboard",
+      "key": "KEY_MENU"
+    },
+    "flip_open": {
+      "map": "keyboard",
+      "key": "KEY_F1"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "IBM 701 整机，1952 年推出的 IBM 首台商用电子计算机，以真空管与 Williams 管存储承载科学与国防计算，是 IBM 大型机血脉的起点。"
+    },
+    {
+      "id": "cpu_cabinet_role",
+      "type": "role",
+      "target": "cpu_cabinet",
+      "text": "中央处理机柜在整机中容纳真空管逻辑与运算控制电路，是三排抽屉式机柜组成的算力核心。"
+    },
+    {
+      "id": "williams_tube_role",
+      "type": "role",
+      "target": "williams_tube",
+      "text": "Williams 管存储机柜在整机中安置阴极射线管存储阵列，用荧光屏上的电荷点保存二进制位。"
+    },
+    {
+      "id": "tape_drive_role",
+      "type": "role",
+      "target": "tape_drive",
+      "text": "磁带机在整机中承担批量输入输出，把程序与数据以磁带形式送入主机。"
+    },
+    {
+      "id": "console_role",
+      "type": "role",
+      "target": "console",
+      "text": "操作控制台在整机中提供拨键开关与指示灯，是操作员启动、检视与干预程序的直接接口。"
+    },
+    {
+      "id": "printer_role",
+      "type": "role",
+      "target": "printer",
+      "text": "行式打印机在整机中把计算结果落成纸面，是那个年代最常用的输出方式。"
+    },
+    {
+      "id": "control_unit_role",
+      "type": "role",
+      "target": "control_unit",
+      "text": "控制单元在整机中按指令节拍调度运算与存储，是真空管逻辑的中枢。"
+    },
+    {
+      "id": "arithmetic_unit_role",
+      "type": "role",
+      "target": "arithmetic_unit",
+      "text": "运算单元在整机中执行加减与移位，串起科学与国防计算的核心工作负载。"
+    },
+    {
+      "id": "crt_store_role",
+      "type": "role",
+      "target": "crt_store",
+      "text": "Williams 管存储阵列在整机中用阴极射线管屏面保存位，是磁芯普及前的主流随机存储方案。"
+    },
+    {
+      "id": "deflection_circuit_role",
+      "type": "role",
+      "target": "deflection_circuit",
+      "text": "偏转与读写电路在整机中负责在管面上定位与刷新电荷点，读回时重写以补偿衰减。"
+    },
+    {
+      "id": "tape_head_role",
+      "type": "role",
+      "target": "tape_head",
+      "text": "磁带读写头在整机中把位流写进磁带或从磁带读回，是批量作业的入口与出口。"
+    },
+    {
+      "id": "tape_reel_role",
+      "type": "role",
+      "target": "tape_reel",
+      "text": "磁带盘在整机中承载程序与数据磁带，一盘磁带即可装下一次作业的输入。"
+    },
+    {
+      "id": "switch_panel_role",
+      "type": "role",
+      "target": "switch_panel",
+      "text": "拨键开关面板在整机中用于手工置入地址与数据，是早期计算机的「键盘」。"
+    },
+    {
+      "id": "lamp_panel_role",
+      "type": "role",
+      "target": "lamp_panel",
+      "text": "指示灯面板在整机中以亮灭显示寄存器与状态，是操作员观察机器内部活动的窗口。"
+    },
+    {
+      "id": "print_unit_role",
+      "type": "role",
+      "target": "print_unit",
+      "text": "行式打印机构在整机中把字符整行敲在纸上，输出速度与可读性兼顾。"
+    },
+    {
+      "id": "defense_calculator",
+      "type": "flow",
+      "target": "whole",
+      "text": "「国防计算器」讲解：701 由国防需求催生，最初客户集中于国防机构与科研院所，是计算机进入国家工程的标志。"
+    },
+    {
+      "id": "ibm_transition",
+      "type": "flow",
+      "target": "whole",
+      "text": "IBM 转型讲解：从制表机到电子计算机，701 是 IBM 大型机帝国的起点，后续 704/709 由此展开。"
+    },
+    {
+      "id": "vacuum_logic",
+      "type": "flow",
+      "target": "cpu_cabinet",
+      "text": "真空管逻辑讲解：机柜内成排真空管完成逻辑与运算，功耗与发热是那个时代绕不开的代价。"
+    },
+    {
+      "id": "williams_storage",
+      "type": "flow",
+      "target": "williams_tube",
+      "text": "Williams 管存储讲解：电荷写在荧光屏上会衰减，读写电路必须不断刷新，是早期随机存储的取舍。"
+    },
+    {
+      "id": "tape_batch",
+      "type": "flow",
+      "target": "tape_drive",
+      "text": "磁带批处理讲解：程序与数据以磁带成批送入，作业是排队跑完的，交互尚未出现。"
+    },
+    {
+      "id": "operator_console",
+      "type": "flow",
+      "target": "console",
+      "text": "操作台讲解：拨键写入、灯排读出，人机交互就是人和一整墙机器面对面。"
+    },
+    {
+      "id": "printout",
+      "type": "flow",
+      "target": "printer",
+      "text": "打印输出讲解：计算结果落到纸面，是当时唯一可带走的「文件」。"
+    }
+  ]
+}

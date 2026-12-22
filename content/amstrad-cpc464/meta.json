@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "id": "amstrad-cpc464",
+    "name": {
+      "zh": "Amstrad CPC 464（家用电脑）",
+      "en": "Amstrad CPC 464 (Home Computer)"
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1984,
+    "manufacturer": "Amstrad",
+    "category": "home_computer",
+    "description": "Amstrad 于 1984 年推出的 8 位家用电脑，采用 Zilog Z80 处理器、64KB 内存、内置磁带机与 Locomotive BASIC，以一体化键盘主机加专用显示器的低价套装在欧洲市场取得成功。",
+    "authors": [
+      {
+        "name": "TASK-353-C 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Amstrad CPC 464",
+        "url": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+        "license": "cc",
+        "accessed_at": "2026-12-07"
+      },
+      {
+        "type": "documentation",
+        "title": "CPCWiki — Amstrad CPC 技术资料",
+        "url": "https://www.cpcwiki.eu/",
+        "license": "cc",
+        "accessed_at": "2026-12-07"
+      },
+      {
+        "type": "manual",
+        "title": "Amstrad CPC 464 用户手册（存档参考）",
+        "url": "https://www.cpcwiki.eu/manuals/",
+        "license": "visual_reference_only",
+        "accessed_at": "2026-12-07"
+      },
+      {
+        "type": "documentation",
+        "title": "Caprice32 — Amstrad CPC 模拟器",
+        "url": "https://github.com/ColinPitrat/caprice32",
+        "license": "licensed",
+        "accessed_at": "2026-12-07"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "Amstrad CPC 464 整机，1984 年推出的 8 位家用电脑，以 Z80 处理器、64KB 内存、内置磁带机与一体化键盘主机加专用显示器的套装设计在欧洲市场流行。"
+      },
+      "transform": {
+        "translation": [0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": null,
+      "children": ["keyboard_chassis", "monitor", "power_supply"],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "z80_home_computer",
+        "cpc_lineage",
+        "all_in_one_design",
+        "basic_in_rom",
+        "european_market"
+      ]
+    },
+    {
+      "id": "keyboard_chassis",
+      "name": "键盘主机",
+      "role": {
+        "zh": "一体化键盘主机在整机中承载 Z80 主板、键盘矩阵与内置磁带机，是计算核心与人机输入的合一体。"
+      },
+      "transform": {
+        "translation": [0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "key_a", "key_b", "key_return", "key_space",
+        "cassette_deck", "z80_cpu", "expansion_connector"
+      ],
+      "annotations": ["keyboard_chassis_role", "integrated_design"],
+      "mesh_ref": "assemblies/keyboard_chassis.gltf"
+    },
+    {
+      "id": "monitor",
+      "name": "显示器",
+      "role": {
+        "zh": "专用显示器在整机中输出 16 色（模式 0）或 4 色（模式 1）图形与文字，是 CPC 464 套装的显示终端。"
+      },
+      "transform": {
+        "translation": [0, 0.5, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": ["screen", "crt_tube"],
+      "annotations": ["monitor_role", "color_display"],
+      "mesh_ref": "assemblies/monitor.gltf"
+    },
+    {
+      "id": "power_supply",
+      "name": "电源",
+      "role": {
+        "zh": "电源在整机中为键盘主机与显示器供电，CPC 464 采用外置电源适配器。"
+      },
+      "transform": {
+        "translation": [0.6, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": ["power_plug"],
+      "annotations": ["power_supply_role"],
+      "mesh_ref": "assemblies/power_supply.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "key_a",
+      "name": "字母键 A",
+      "type": "key",
+      "role": {
+        "zh": "字母键 A 在整机中输入字符 A，是 CPC 464 键盘矩阵的一员。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["key_a_role"]
+    },
+    {
+      "id": "key_b",
+      "name": "字母键 B",
+      "type": "key",
+      "role": {
+        "zh": "字母键 B 在整机中输入字符 B，是 CPC 464 键盘矩阵的一员。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["key_b_role"]
+    },
+    {
+      "id": "key_return",
+      "name": "回车键",
+      "type": "key",
+      "role": {
+        "zh": "回车键在整机中确认输入或执行 BASIC 命令，是键盘的主要功能键之一。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["key_return_role"]
+    },
+    {
+      "id": "key_space",
+      "name": "空格键",
+      "type": "key",
+      "role": {
+        "zh": "空格键在整机中输入空格字符，常用于分隔文本与游戏操作。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["key_space_role"]
+    },
+    {
+      "id": "cassette_deck",
+      "name": "内置磁带机",
+      "type": "cassette",
+      "role": {
+        "zh": "内置磁带机在整机中读写标准磁带，是 CPC 464 加载与保存程序的主要介质。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["cassette_deck_role", "tape_storage"]
+    },
+    {
+      "id": "z80_cpu",
+      "name": "Z80 处理器",
+      "type": "cpu",
+      "role": {
+        "zh": "Zilog Z80 处理器在整机中作为主 CPU，执行机器码与 Locomotive BASIC 解释程序。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["z80_cpu_role", "z80_arch"]
+    },
+    {
+      "id": "expansion_connector",
+      "name": "扩展接口",
+      "type": "port",
+      "role": {
+        "zh": "扩展接口在整机中连接外部扩展设备（如磁盘驱动器、打印机）。"
+      },
+      "assembly": "keyboard_chassis",
+      "annotations": ["expansion_connector_role", "expansion_port"]
+    },
+    {
+      "id": "screen",
+      "name": "显示屏",
+      "type": "screen",
+      "role": {
+        "zh": "显示屏在整机中呈现彩色图形与文字，分辨率依显示模式而不同。"
+      },
+      "assembly": "monitor",
+      "annotations": ["screen_role", "graphics_mode"]
+    },
+    {
+      "id": "crt_tube",
+      "name": "CRT 显像管",
+      "type": "crt",
+      "role": {
+        "zh": "CRT 显像管在整机中将视频信号转为可见光输出，是专用显示器的成像核心。"
+      },
+      "assembly": "monitor",
+      "annotations": ["crt_tube_role"]
+    },
+    {
+      "id": "power_plug",
+      "name": "电源插头",
+      "type": "plug",
+      "role": {
+        "zh": "电源插头在整机中接入市电，经电源适配器转换后为主机与显示器供电。"
+      },
+      "assembly": "power_supply",
+      "annotations": ["power_plug_role"]
+    }
+  ],
+  "runtime": {
+    "emulator": "caprice32",
+    "version": "需核实",
+    "system": "Amstrad CPC 464",
+    "media_hint": "tape",
+    "bios_required": true,
+    "bios_guide_url": "需自备 Locomotive BASIC 与系统 ROM，本包不随附",
+    "output_sinks": [
+      {
+        "id": "external_crt_0",
+        "surface": "external_crt",
+        "type": "video",
+        "format": "rgb"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm16"
+      }
+    ],
+    "input_map": {
+      "power": {
+        "map": "keyboard",
+        "key": "KEY_POWER"
+      },
+      "reset": {
+        "map": "keyboard",
+        "key": "KEY_RESET"
+      },
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "space": {
+        "map": "keyboard",
+        "key": "KEY_SPACE"
+      },
+      "escape": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      }
+    }
+  }
+}

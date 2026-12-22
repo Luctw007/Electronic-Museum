@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "id": "osborne-1",
+    "name": {
+      "zh": "Osborne 1",
+      "en": "Osborne 1"
+    },
+    "intro": {
+      "zh": "Osborne 1 是 1981 年奥斯本电脑推出的首台取得商业成功的便携计算机，把 CP/M、双软驱、5 英寸 CRT 与折叠键盘装进一个可提走的箱体，并以捆绑办公软件重新定义了「买机器即得工作环境」。",
+      "en": "The Osborne 1, launched in 1981, was the first commercially successful portable computer, packing CP/M, twin floppy drives, a 5-inch CRT and a folding keyboard into one carryable case."
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1981,
+    "manufacturer": "Osborne Computer",
+    "category": "personal-computer",
+    "description": "Osborne 1（1981），8 位便携计算机：Z80 处理器、CP/M 2.2、双 5.25 英寸软驱、5 英寸单色 CRT（约 52×24 字符）、折叠键盘、约 24 磅整机重量、捆绑办公软件。演示向（无专用模拟器，emulator=none）。",
+    "authors": [
+      {
+        "name": "TASK-378-B 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Osborne 1",
+        "url": "https://en.wikipedia.org/wiki/Osborne_1",
+        "license": "cc",
+        "accessed_at": "2026-12-09"
+      },
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Osborne Computer Corporation",
+        "url": "https://en.wikipedia.org/wiki/Osborne_Computer_Corporation",
+        "license": "cc",
+        "accessed_at": "2026-12-09"
+      },
+      {
+        "type": "documentation",
+        "title": "Wikipedia — CP/M",
+        "url": "https://en.wikipedia.org/wiki/CP/M",
+        "license": "cc",
+        "accessed_at": "2026-12-09"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "Osborne 1 整机，1981 年奥斯本电脑推出的首台取得商业成功的便携计算机，把 CP/M、双软驱、5 英寸 CRT、折叠键盘与一整套办公软件装进一个可提走的箱体，是「便携」从实验走向商品的原型。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": null,
+      "children": [
+        "case",
+        "crt",
+        "keyboard",
+        "floppy_drives",
+        "motherboard",
+        "power_supply"
+      ],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "first_portable",
+        "cp_m_bundle",
+        "luggable_form",
+        "osborne_effect",
+        "bundled_software",
+        "price_position"
+      ]
+    },
+    {
+      "id": "case",
+      "name": "机身箱体（含提手）",
+      "role": {
+        "zh": "机身箱体在整机中构成可以合盖提走的硬壳，前盖合上时包住键盘与屏幕，提手位于箱体上部，是把「台式机 + 显示器 + 键盘」折叠成一个行李箱的载体。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "shell_body",
+        "carry_handle",
+        "cable_storage"
+      ],
+      "annotations": [
+        "case_role"
+      ],
+      "mesh_ref": "assemblies/case.gltf"
+    },
+    {
+      "id": "crt",
+      "name": "内置 5 英寸 CRT 显示器",
+      "role": {
+        "zh": "内置 CRT 在整机中嵌于箱体前部，以 5 英寸单色显像管显示字符界面，是 Osborne 1 把显示器收进机身的核心部件。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "crt_tube",
+        "crt_bezel"
+      ],
+      "annotations": [
+        "crt_role",
+        "text_52x24"
+      ],
+      "mesh_ref": "assemblies/crt.gltf"
+    },
+    {
+      "id": "keyboard",
+      "name": "折叠键盘",
+      "role": {
+        "zh": "折叠键盘在整机中位于前盖内侧，合盖时随前盖翻转收进箱体，开盖后平放于机身前方，是便携机「开箱即用」的交互界面。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "key_matrix",
+        "fold_hinge"
+      ],
+      "annotations": [
+        "keyboard_role"
+      ],
+      "mesh_ref": "assemblies/keyboard.gltf"
+    },
+    {
+      "id": "floppy_drives",
+      "name": "双 5.25 英寸软驱",
+      "role": {
+        "zh": "双软驱在整机中并排置于箱体中部，一台放系统盘、一台放数据盘，让整机不必外接存储即可运行 CP/M 与办公软件。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "drive_a",
+        "drive_b",
+        "drive_faceplate"
+      ],
+      "annotations": [
+        "floppy_drives_role",
+        "dual_floppy"
+      ],
+      "mesh_ref": "assemblies/floppy_drives.gltf"
+    },
+    {
+      "id": "motherboard",
+      "name": "主板（Z80 与内存）",
+      "role": {
+        "zh": "主板在整机中承载 Z80 处理器、内存与串并口，是整机的运算与接口中枢，也是 CP/M 软件生态得以运行的硬件基础。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "z80_cpu",
+        "ram_chips",
+        "rom_chips",
+        "serial_port",
+        "parallel_port"
+      ],
+      "annotations": [
+        "motherboard_role",
+        "port_expansion",
+        "z80_cpm"
+      ],
+      "mesh_ref": "assemblies/motherboard.gltf"
+    },
+    {
+      "id": "power_supply",
+      "name": "电源",
+      "role": {
+        "zh": "电源在整机中位于箱体后部，把市电转为整机各部件所需的直流电压，是这台「能提着走的计算机」摆脱外接电源箱的关键。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [
+        "transformer",
+        "power_switch"
+      ],
+      "annotations": [
+        "power_supply_role"
+      ],
+      "mesh_ref": "assemblies/power_supply.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "shell_body",
+      "name": "箱体主壳",
+      "type": "cover",
+      "role": {
+        "zh": "箱体主壳在整机中构成机身的六面外壳，正面开门、背面走线，是整机可提可放的结构骨架。"
+      },
+      "assembly": "case",
+      "annotations": [
+        "shell_body_role"
+      ]
+    },
+    {
+      "id": "carry_handle",
+      "name": "提手",
+      "type": "handle",
+      "role": {
+        "zh": "提手在整机中跨过箱体顶部，把二十多磅的整机变成可以单手拎走的行李，是「便携」最直白的物证。"
+      },
+      "assembly": "case",
+      "annotations": [
+        "carry_handle_role"
+      ]
+    },
+    {
+      "id": "cable_storage",
+      "name": "线缆收纳仓",
+      "type": "compartment",
+      "role": {
+        "zh": "线缆收纳仓在整机中位于箱体内侧，收放电线与可选调制解调器线，让合盖提走时不必另找袋子装线。"
+      },
+      "assembly": "case",
+      "annotations": [
+        "cable_storage_role"
+      ]
+    },
+    {
+      "id": "crt_tube",
+      "name": "5 英寸单色显像管",
+      "type": "crt",
+      "role": {
+        "zh": "显像管在整机中负责字符显示，屏幕尺寸约 5 英寸，按字符行列排布呈现 CP/M 的文本界面。"
+      },
+      "assembly": "crt",
+      "annotations": [
+        "crt_tube_role"
+      ]
+    },
+    {
+      "id": "crt_bezel",
+      "name": "屏幕面框",
+      "type": "bezel",
+      "role": {
+        "zh": "屏幕面框在整机中包住显像管前缘，遮住管颈与高压部件，也让前盖合上时屏幕不被键盘压到。"
+      },
+      "assembly": "crt",
+      "annotations": [
+        "crt_bezel_role"
+      ]
+    },
+    {
+      "id": "key_matrix",
+      "name": "键盘按键区",
+      "type": "keypad",
+      "role": {
+        "zh": "按键区在整机中提供字母、数字与编辑键，按终端式布局排列，是 CP/M 命令行与文字处理的主要输入面。"
+      },
+      "assembly": "keyboard",
+      "annotations": [
+        "key_matrix_role"
+      ]
+    },
+    {
+      "id": "fold_hinge",
+      "name": "折叠铰链",
+      "type": "hinge",
+      "role": {
+        "zh": "折叠铰链在整机中连接前盖与键盘托板，合盖时键盘随之翻转收进箱体，是这台机器「开合即用」的机械核心。"
+      },
+      "assembly": "keyboard",
+      "annotations": [
+        "fold_hinge_role"
+      ]
+    },
+    {
+      "id": "drive_a",
+      "name": "软驱 A",
+      "type": "floppy",
+      "role": {
+        "zh": "软驱 A 在整机中通常装载 CP/M 系统盘，开机后从这一台引导，是整机的启动盘位。"
+      },
+      "assembly": "floppy_drives",
+      "annotations": [
+        "drive_a_role"
+      ]
+    },
+    {
+      "id": "drive_b",
+      "name": "软驱 B",
+      "type": "floppy",
+      "role": {
+        "zh": "软驱 B 在整机中装载数据盘与软件盘，与 A 驱配合完成「系统盘 + 工作盘」的双盘工作流。"
+      },
+      "assembly": "floppy_drives",
+      "annotations": [
+        "drive_b_role"
+      ]
+    },
+    {
+      "id": "drive_faceplate",
+      "name": "软驱面板",
+      "type": "bezel",
+      "role": {
+        "zh": "软驱面板在整机中覆盖两个驱动器开口，露出插盘缝与弹出杆，是用户与磁盘交换数据的接触面。"
+      },
+      "assembly": "floppy_drives",
+      "annotations": [
+        "drive_faceplate_role"
+      ]
+    },
+    {
+      "id": "z80_cpu",
+      "name": "Z80 处理器",
+      "type": "ic",
+      "role": {
+        "zh": "Z80 处理器在整机中执行 CP/M 的指令流，是 1980 年代 8 位办公软件生态的通用算力底座。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "z80_cpu_role"
+      ]
+    },
+    {
+      "id": "ram_chips",
+      "name": "内存芯片",
+      "type": "ram",
+      "role": {
+        "zh": "内存芯片在整机中提供 CP/M 运行所需的工作区，容量按当时标准配置，决定可运行的软件规模。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "ram_chips_role"
+      ]
+    },
+    {
+      "id": "rom_chips",
+      "name": "引导 ROM",
+      "type": "rom",
+      "role": {
+        "zh": "引导 ROM 在整机中存放开机自检与引导程序，上电后把控制权交给 A 驱里的系统盘。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "rom_chips_role"
+      ]
+    },
+    {
+      "id": "serial_port",
+      "name": "串口",
+      "type": "connector",
+      "role": {
+        "zh": "串口在整机中提供 RS-232 异步通信，可接打印机、终端或调制解调器，是这台机器对外的第一条数据通道。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "serial_port_role"
+      ]
+    },
+    {
+      "id": "parallel_port",
+      "name": "并口",
+      "type": "connector",
+      "role": {
+        "zh": "并口在整机中提供并行打印输出，接点阵打印机即可把屏幕上的文字变成纸面文件。"
+      },
+      "assembly": "motherboard",
+      "annotations": [
+        "parallel_port_role"
+      ]
+    },
+    {
+      "id": "transformer",
+      "name": "变压器",
+      "type": "power",
+      "role": {
+        "zh": "变压器在整机中把市电降压整流，为显像管、软驱与主板提供各路直流电压。"
+      },
+      "assembly": "power_supply",
+      "annotations": [
+        "transformer_role"
+      ]
+    },
+    {
+      "id": "power_switch",
+      "name": "电源开关",
+      "type": "switch",
+      "role": {
+        "zh": "电源开关在整机中位于箱体侧面，是整机上电与断电的唯一入口。"
+      },
+      "assembly": "power_supply",
+      "annotations": [
+        "power_switch_role"
+      ]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "1.0.0",
+    "system": "Osborne 1",
+    "media_hint": "floppy",
+    "bios_required": false,
+    "bios_guide_url": null,
+    "output_sinks": [
+      {
+        "id": "internal_crt_0",
+        "surface": "internal_crt",
+        "type": "video",
+        "format": "text"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm16"
+      }
+    ],
+    "input_map": {
+      "power": {
+        "map": "keyboard",
+        "key": "KEY_POWER"
+      },
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "escape": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      },
+      "backspace": {
+        "map": "keyboard",
+        "key": "KEY_BACKSPACE"
+      },
+      "up": {
+        "map": "keyboard",
+        "key": "KEY_UP"
+      },
+      "down": {
+        "map": "keyboard",
+        "key": "KEY_DOWN"
+      },
+      "left": {
+        "map": "keyboard",
+        "key": "KEY_LEFT"
+      },
+      "right": {
+        "map": "keyboard",
+        "key": "KEY_RIGHT"
+      },
+      "drive_a_select": {
+        "map": "keyboard",
+        "key": "KEY_A"
+      },
+      "drive_b_select": {
+        "map": "keyboard",
+        "key": "KEY_B"
+      },
+      "reset": {
+        "map": "keyboard",
+        "key": "KEY_RESET"
+      }
+    }
+  }
+}

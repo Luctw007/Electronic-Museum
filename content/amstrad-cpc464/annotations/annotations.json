@@ -1,0 +1,154 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "Amstrad CPC 464 整机，1984 年推出的 8 位家用电脑，以 Z80 处理器、64KB 内存、内置磁带机与一体化键盘主机加专用显示器的套装设计在欧洲市场流行。"
+    },
+    {
+      "id": "keyboard_chassis_role",
+      "type": "role",
+      "target": "keyboard_chassis",
+      "text": "一体化键盘主机在整机中承载 Z80 主板、键盘矩阵与内置磁带机，是计算核心与人机输入的合一体。"
+    },
+    {
+      "id": "monitor_role",
+      "type": "role",
+      "target": "monitor",
+      "text": "专用显示器在整机中输出 16 色（模式 0）或 4 色（模式 1）图形与文字，是 CPC 464 套装的显示终端。"
+    },
+    {
+      "id": "power_supply_role",
+      "type": "role",
+      "target": "power_supply",
+      "text": "电源在整机中为键盘主机与显示器供电，CPC 464 采用外置电源适配器。"
+    },
+    {
+      "id": "key_a_role",
+      "type": "role",
+      "target": "key_a",
+      "text": "字母键 A 在整机中输入字符 A，是 CPC 464 键盘矩阵的一员。"
+    },
+    {
+      "id": "key_b_role",
+      "type": "role",
+      "target": "key_b",
+      "text": "字母键 B 在整机中输入字符 B，是 CPC 464 键盘矩阵的一员。"
+    },
+    {
+      "id": "key_return_role",
+      "type": "role",
+      "target": "key_return",
+      "text": "回车键在整机中确认输入或执行 BASIC 命令，是键盘的主要功能键之一。"
+    },
+    {
+      "id": "key_space_role",
+      "type": "role",
+      "target": "key_space",
+      "text": "空格键在整机中输入空格字符，常用于分隔文本与游戏操作。"
+    },
+    {
+      "id": "cassette_deck_role",
+      "type": "role",
+      "target": "cassette_deck",
+      "text": "内置磁带机在整机中读写标准磁带，是 CPC 464 加载与保存程序的主要介质。"
+    },
+    {
+      "id": "z80_cpu_role",
+      "type": "role",
+      "target": "z80_cpu",
+      "text": "Zilog Z80 处理器在整机中作为主 CPU，执行机器码与 Locomotive BASIC 解释程序。"
+    },
+    {
+      "id": "expansion_connector_role",
+      "type": "role",
+      "target": "expansion_connector",
+      "text": "扩展接口在整机中连接外部扩展设备（如磁盘驱动器、打印机）。"
+    },
+    {
+      "id": "screen_role",
+      "type": "role",
+      "target": "screen",
+      "text": "显示屏在整机中呈现彩色图形与文字，分辨率依显示模式而不同。"
+    },
+    {
+      "id": "crt_tube_role",
+      "type": "role",
+      "target": "crt_tube",
+      "text": "CRT 显像管在整机中将视频信号转为可见光输出，是专用显示器的成像核心。"
+    },
+    {
+      "id": "power_plug_role",
+      "type": "role",
+      "target": "power_plug",
+      "text": "电源插头在整机中接入市电，经电源适配器转换后为主机与显示器供电。"
+    },
+    {
+      "id": "z80_home_computer",
+      "type": "flow",
+      "target": "whole",
+      "text": "Z80 家用电脑讲解：CPC 464 采用 Zilog Z80 处理器，是 1980 年代众多 8 位家用电脑的主流 CPU 选择，兼容 CP/M 软件生态。"
+    },
+    {
+      "id": "cpc_lineage",
+      "type": "flow",
+      "target": "whole",
+      "text": "CPC 血脉讲解：CPC 464 是 Amstrad CPC 系列的首发型号，后续 664、6128 等型号在内存与磁盘配置上升级，形成完整的家用电脑产品线。"
+    },
+    {
+      "id": "all_in_one_design",
+      "type": "flow",
+      "target": "keyboard_chassis",
+      "text": "一体化设计讲解：CPC 464 将主板、键盘与磁带机整合在键盘机箱内，配专用显示器即插即用，降低了家用电脑的使用门槛。"
+    },
+    {
+      "id": "basic_in_rom",
+      "type": "flow",
+      "target": "whole",
+      "text": "ROM BASIC 讲解：CPC 464 内置 Locomotive BASIC 解释器，开机即可编程，是 1980 年代家用电脑普及编程的重要方式。"
+    },
+    {
+      "id": "european_market",
+      "type": "flow",
+      "target": "whole",
+      "text": "欧洲市场讲解：CPC 464 在英国与欧洲大陆广受欢迎，与 Sinclair ZX Spectrum、Commodore 64 形成三足鼎立的家用电脑市场。"
+    },
+    {
+      "id": "integrated_design",
+      "type": "flow",
+      "target": "keyboard_chassis",
+      "text": "合一体讲解：键盘主机把计算与输入合为一体，显示器独立，这种「键盘即主机」的设计成为后来许多家用电脑的范式。"
+    },
+    {
+      "id": "color_display",
+      "type": "flow",
+      "target": "monitor",
+      "text": "彩色显示讲解：CPC 464 支持 27 色调色板，模式 0 可达 16 色同屏，在 8 位家用电脑中属于色彩表现较强的产品。"
+    },
+    {
+      "id": "tape_storage",
+      "type": "flow",
+      "target": "cassette_deck",
+      "text": "磁带存储讲解：CPC 464 内置磁带机使用标准音频磁带保存程序，加载速度较慢但介质廉价，是家用电脑时代的主流存储方式。"
+    },
+    {
+      "id": "z80_arch",
+      "type": "flow",
+      "target": "z80_cpu",
+      "text": "Z80 架构讲解：Z80 拥有 8 位数据总线与 16 位地址总线，可寻址 64KB 内存，指令集丰富，是 8 位时代最成功的处理器之一。"
+    },
+    {
+      "id": "expansion_port",
+      "type": "flow",
+      "target": "expansion_connector",
+      "text": "扩展接口讲解：CPC 464 通过扩展接口可外接磁盘驱动器、打印机等外设。"
+    },
+    {
+      "id": "graphics_mode",
+      "type": "flow",
+      "target": "screen",
+      "text": "显示模式讲解：CPC 464 提供三种显示模式——模式 0（160×200，16 色）、模式 1（320×200，4 色）、模式 2（640×200，2 色），兼顾色彩与分辨率。"
+    }
+  ]
+}

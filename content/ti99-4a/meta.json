@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "id": "ti99-4a",
+    "name": {
+      "zh": "TI-99/4A",
+      "en": "TI-99/4A Home Computer"
+    },
+    "intro": {
+      "zh": "TI-99/4A 是德州仪器 1981 年推出的家用电脑，用 16 位 TMS9900 处理器与插卡式 ROM 卡带把「16 位」带进客厅，又以 1983 年 99 美元降价卷入家用电脑价格战。",
+      "en": "The TI-99/4A, released by Texas Instruments in 1981, brought a 16-bit TMS9900 CPU and cartridge ROM software into the living room and joined the 1983 home-computer price war at $99."
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1981,
+    "manufacturer": "德州仪器（Texas Instruments）",
+    "category": "home-computer",
+    "description": "TI-99/4A（1981）：TMS9900 16 位 CPU、TMS9918A 视频显示、SN76489 声音、16KB VDP 显存、插卡式 ROM 卡带；1983 年降至 99 美元。演示向（emulator=none，预留 MAME 类槽位）。",
+    "authors": [
+      {
+        "name": "TASK-388-C 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — TI-99/4A",
+        "url": "https://en.wikipedia.org/wiki/TI-99/4A",
+        "license": "cc",
+        "accessed_at": "2026-12-10"
+      },
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Texas Instruments TMS9900",
+        "url": "https://en.wikipedia.org/wiki/Texas_Instruments_TMS9900",
+        "license": "cc",
+        "accessed_at": "2026-12-10"
+      },
+      {
+        "type": "documentation",
+        "title": "Wikipedia — TMS9918 (VDP)",
+        "url": "https://en.wikipedia.org/wiki/Texas_Instruments_TMS9918",
+        "license": "cc",
+        "accessed_at": "2026-12-10"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "whole",
+      "name": "整机",
+      "role": {
+        "zh": "TI-99/4A 整机，1981 年推出的家用电脑，以 16 位 TMS9900 与插卡式 ROM 卡带为标识，把「16 位」带进客厅。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": null,
+      "children": [
+        "console",
+        "cartridge",
+        "psu",
+        "joystick",
+        "rf_modulator"
+      ],
+      "components": [],
+      "annotations": [
+        "whole_role",
+        "home_computer_1981",
+        "sixteen_bit",
+        "price_war"
+      ]
+    },
+    {
+      "id": "console",
+      "name": "主机（含键盘）",
+      "role": {
+        "zh": "主机在整机中作为核心单元，内含 TMS9900 处理器、TMS9918A 视频芯片、SN76489 声音芯片与一体化键盘，是全部运算与输入的所在。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": [
+        "console_role"
+      ],
+      "mesh_ref": "assemblies/console.gltf"
+    },
+    {
+      "id": "cartridge",
+      "name": "ROM 卡带",
+      "role": {
+        "zh": "ROM 卡带在整机中作为软件载体，插进主机右前方的卡槽，卡内 ROM 直接映射进地址空间，是 TI 的「插卡即用」软件模式。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": [
+        "cartridge_role"
+      ],
+      "mesh_ref": "assemblies/cartridge.gltf"
+    },
+    {
+      "id": "psu",
+      "name": "外置电源",
+      "role": {
+        "zh": "外置电源在整机中把市电转为机身所需直流，是 TI 把发热与重量移出主机的做法。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": [
+        "psu_role"
+      ],
+      "mesh_ref": "assemblies/psu.gltf"
+    },
+    {
+      "id": "joystick",
+      "name": "摇杆手柄",
+      "role": {
+        "zh": "摇杆手柄在整机中作为游戏与方向输入，单杆加一个侧键，插主机左侧的接口。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": [
+        "joystick_role"
+      ],
+      "mesh_ref": "assemblies/joystick.gltf"
+    },
+    {
+      "id": "rf_modulator",
+      "name": "射频调制盒",
+      "role": {
+        "zh": "射频调制盒在整机中把视频与伴音调制成电视信号，让家用电视充当显示器。"
+      },
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "whole",
+      "children": [],
+      "components": [],
+      "annotations": [
+        "rf_modulator_role"
+      ],
+      "mesh_ref": "assemblies/rf_modulator.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "cpu_tms9900",
+      "name": "TMS9900 处理器",
+      "type": "cpu",
+      "role": {
+        "zh": "TMS9900 处理器在整机中作为 16 位计算核心，是当时家用机里少见的 16 位芯片。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "cpu_tms9900_role"
+      ]
+    },
+    {
+      "id": "vdp_tms9918a",
+      "name": "TMS9918A 视频显示",
+      "type": "ic",
+      "role": {
+        "zh": "TMS9918A 在整机中负责图形与字符显示，配 16KB 显存输出到电视。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "vdp_tms9918a_role"
+      ]
+    },
+    {
+      "id": "sound_sn76489",
+      "name": "SN76489 声音芯片",
+      "type": "ic",
+      "role": {
+        "zh": "SN76489 在整机中生成三路方波与一路噪声，是那个年代家用机的标准声音方案。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "sound_sn76489_role"
+      ]
+    },
+    {
+      "id": "scratchpad_ram",
+      "name": "256 字节便签内存",
+      "type": "ram",
+      "role": {
+        "zh": "便签内存在整机中存放处理器直接寻址的 256 字节工作区，程序主体则放在显存与卡带里。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "scratchpad_ram_role"
+      ]
+    },
+    {
+      "id": "grom",
+      "name": "GROM 图形只读存储器",
+      "type": "rom",
+      "role": {
+        "zh": "GROM 在整机中固化 BASIC 解释器与字符字形，是开机即用的软件基础。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "grom_role"
+      ]
+    },
+    {
+      "id": "keyboard",
+      "name": "一体化键盘",
+      "type": "keyboard",
+      "role": {
+        "zh": "一体化键盘在整机中提供字符输入，与主机同壳，是 TI 把「电脑」做成家电外形的一部分。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "keyboard_role"
+      ]
+    },
+    {
+      "id": "cartridge_slot",
+      "name": "卡带插槽",
+      "type": "slot",
+      "role": {
+        "zh": "卡带插槽在整机中位于主机右前方，插入 ROM 卡带即可加载软件，是扩展与游戏的主通道。"
+      },
+      "assembly": "console",
+      "annotations": [
+        "cartridge_slot_role"
+      ]
+    },
+    {
+      "id": "cart_rom",
+      "name": "卡带 ROM",
+      "type": "rom",
+      "role": {
+        "zh": "卡带 ROM 在整机中保存游戏或应用代码，插入即映射入地址空间，无需磁盘与加载器。"
+      },
+      "assembly": "cartridge",
+      "annotations": [
+        "cart_rom_role"
+      ]
+    },
+    {
+      "id": "psu_brick",
+      "name": "电源砖",
+      "type": "psu",
+      "role": {
+        "zh": "电源砖在整机中把市电整流为直流并经线缆送入主机，减轻机内发热。"
+      },
+      "assembly": "psu",
+      "annotations": [
+        "psu_brick_role"
+      ]
+    },
+    {
+      "id": "stick_gate",
+      "name": "摇杆",
+      "type": "input",
+      "role": {
+        "zh": "摇杆在整机中提供四方向输入，用于游戏与光标移动，是家用机手柄的早期形态。"
+      },
+      "assembly": "joystick",
+      "annotations": [
+        "stick_gate_role"
+      ]
+    },
+    {
+      "id": "fire_button",
+      "name": "射击键",
+      "type": "button",
+      "role": {
+        "zh": "射击键在整机中提供单键动作输入，与摇杆配合完成游戏操作。"
+      },
+      "assembly": "joystick",
+      "annotations": [
+        "fire_button_role"
+      ]
+    },
+    {
+      "id": "rf_switch",
+      "name": "射频切换盒",
+      "type": "connector",
+      "role": {
+        "zh": "射频切换盒在整机中把主机信号送到电视天线端，并在电视与天线之间切换。"
+      },
+      "assembly": "rf_modulator",
+      "annotations": [
+        "rf_switch_role"
+      ]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "1.0.0",
+    "system": "TI-99/4A",
+    "media_hint": "cartridge",
+    "bios_required": false,
+    "bios_guide_url": null,
+    "output_sinks": [
+      {
+        "id": "tv_out_0",
+        "surface": "external_crt",
+        "type": "video",
+        "format": "composite"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm16"
+      }
+    ],
+    "input_map": {
+      "up": {
+        "map": "joystick",
+        "key": "axis_y"
+      },
+      "down": {
+        "map": "joystick",
+        "key": "axis_y"
+      },
+      "left": {
+        "map": "joystick",
+        "key": "axis_x"
+      },
+      "right": {
+        "map": "joystick",
+        "key": "axis_x"
+      },
+      "fire": {
+        "map": "joystick",
+        "key": "btn0"
+      },
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "escape": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      }
+    }
+  }
+}

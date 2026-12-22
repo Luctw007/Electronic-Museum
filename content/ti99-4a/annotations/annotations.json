@@ -1,0 +1,160 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "TI-99/4A 整机，1981 年推出的家用电脑，以 16 位 TMS9900 与插卡式 ROM 卡带为标识，把「16 位」带进客厅。"
+    },
+    {
+      "id": "console_role",
+      "type": "role",
+      "target": "console",
+      "text": "主机在整机中作为核心单元，内含 TMS9900 处理器、TMS9918A 视频芯片、SN76489 声音芯片与一体化键盘，是全部运算与输入的所在。"
+    },
+    {
+      "id": "cartridge_role",
+      "type": "role",
+      "target": "cartridge",
+      "text": "ROM 卡带在整机中作为软件载体，插进主机右前方的卡槽，卡内 ROM 直接映射进地址空间，是 TI 的「插卡即用」软件模式。"
+    },
+    {
+      "id": "psu_role",
+      "type": "role",
+      "target": "psu",
+      "text": "外置电源在整机中把市电转为机身所需直流，是 TI 把发热与重量移出主机的做法。"
+    },
+    {
+      "id": "joystick_role",
+      "type": "role",
+      "target": "joystick",
+      "text": "摇杆手柄在整机中作为游戏与方向输入，单杆加一个侧键，插主机左侧的接口。"
+    },
+    {
+      "id": "rf_modulator_role",
+      "type": "role",
+      "target": "rf_modulator",
+      "text": "射频调制盒在整机中把视频与伴音调制成电视信号，让家用电视充当显示器。"
+    },
+    {
+      "id": "cpu_tms9900_role",
+      "type": "role",
+      "target": "cpu_tms9900",
+      "text": "TMS9900 处理器在整机中作为 16 位计算核心，是当时家用机里少见的 16 位芯片。"
+    },
+    {
+      "id": "vdp_tms9918a_role",
+      "type": "role",
+      "target": "vdp_tms9918a",
+      "text": "TMS9918A 在整机中负责图形与字符显示，配 16KB 显存输出到电视。"
+    },
+    {
+      "id": "sound_sn76489_role",
+      "type": "role",
+      "target": "sound_sn76489",
+      "text": "SN76489 在整机中生成三路方波与一路噪声，是那个年代家用机的标准声音方案。"
+    },
+    {
+      "id": "scratchpad_ram_role",
+      "type": "role",
+      "target": "scratchpad_ram",
+      "text": "便签内存在整机中存放处理器直接寻址的 256 字节工作区，程序主体则放在显存与卡带里。"
+    },
+    {
+      "id": "grom_role",
+      "type": "role",
+      "target": "grom",
+      "text": "GROM 在整机中固化 BASIC 解释器与字符字形，是开机即用的软件基础。"
+    },
+    {
+      "id": "keyboard_role",
+      "type": "role",
+      "target": "keyboard",
+      "text": "一体化键盘在整机中提供字符输入，与主机同壳，是 TI 把「电脑」做成家电外形的一部分。"
+    },
+    {
+      "id": "cartridge_slot_role",
+      "type": "role",
+      "target": "cartridge_slot",
+      "text": "卡带插槽在整机中位于主机右前方，插入 ROM 卡带即可加载软件，是扩展与游戏的主通道。"
+    },
+    {
+      "id": "cart_rom_role",
+      "type": "role",
+      "target": "cart_rom",
+      "text": "卡带 ROM 在整机中保存游戏或应用代码，插入即映射入地址空间，无需磁盘与加载器。"
+    },
+    {
+      "id": "psu_brick_role",
+      "type": "role",
+      "target": "psu_brick",
+      "text": "电源砖在整机中把市电整流为直流并经线缆送入主机，减轻机内发热。"
+    },
+    {
+      "id": "stick_gate_role",
+      "type": "role",
+      "target": "stick_gate",
+      "text": "摇杆在整机中提供四方向输入，用于游戏与光标移动，是家用机手柄的早期形态。"
+    },
+    {
+      "id": "fire_button_role",
+      "type": "role",
+      "target": "fire_button",
+      "text": "射击键在整机中提供单键动作输入，与摇杆配合完成游戏操作。"
+    },
+    {
+      "id": "rf_switch_role",
+      "type": "role",
+      "target": "rf_switch",
+      "text": "射频切换盒在整机中把主机信号送到电视天线端，并在电视与天线之间切换。"
+    },
+    {
+      "id": "home_computer_1981",
+      "type": "flow",
+      "target": "whole",
+      "text": "家用电脑元年讲解：1981 年前后家用电脑集中登场，TI-99/4A 以 16 位处理器与家电外形切入客厅场景。"
+    },
+    {
+      "id": "sixteen_bit",
+      "type": "flow",
+      "target": "cpu_tms9900",
+      "text": "16 位卖点讲解：TMS9900 让「16 位」成为家用机宣传语，但内存架构与成本也带来取舍。"
+    },
+    {
+      "id": "price_war",
+      "type": "flow",
+      "target": "whole",
+      "text": "价格战讲解：1983 年 TI 把售价降到 99 美元，家用电脑价格战由此进入白热化，也加速了产品线收缩。"
+    },
+    {
+      "id": "cartridge_model",
+      "type": "flow",
+      "target": "cartridge_slot",
+      "text": "插卡软件模式讲解：软件以 ROM 卡带发行，插卡即用，是游戏机式分发的延伸。"
+    },
+    {
+      "id": "speech_synth",
+      "type": "flow",
+      "target": "console",
+      "text": "语音合成讲解：TI 曾推出 Solid State Speech 语音合成附件，是家用机语音交互的早期尝试，型号与年份待实物核实。"
+    },
+    {
+      "id": "tv_output",
+      "type": "flow",
+      "target": "rf_modulator",
+      "text": "电视输出讲解：主机经射频调制盒接到电视天线端，电视兼任显示器与扬声器。"
+    },
+    {
+      "id": "joystick_game",
+      "type": "flow",
+      "target": "joystick",
+      "text": "摇杆游戏讲解：单杆单键的输入方案把街机手感带进客厅，也限制了复杂操作。"
+    },
+    {
+      "id": "ti_basic",
+      "type": "flow",
+      "target": "grom",
+      "text": "内置 BASIC 讲解：开机即进 BASIC，GROM 固化解释器，降低上手门槛。"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "annotations": [
+    {
+      "id": "whole_role",
+      "type": "role",
+      "target": "whole",
+      "text": "Osborne 1 整机，1981 年奥斯本电脑推出的首台取得商业成功的便携计算机，把 CP/M、双软驱、5 英寸 CRT、折叠键盘与一整套办公软件装进一个可提走的箱体，是「便携」从实验走向商品的原型。"
+    },
+    {
+      "id": "case_role",
+      "type": "role",
+      "target": "case",
+      "text": "机身箱体在整机中构成可以合盖提走的硬壳，前盖合上时包住键盘与屏幕，提手位于箱体上部，是把「台式机 + 显示器 + 键盘」折叠成一个行李箱的载体。"
+    },
+    {
+      "id": "crt_role",
+      "type": "role",
+      "target": "crt",
+      "text": "内置 CRT 在整机中嵌于箱体前部，以 5 英寸单色显像管显示字符界面，是 Osborne 1 把显示器收进机身的核心部件。"
+    },
+    {
+      "id": "keyboard_role",
+      "type": "role",
+      "target": "keyboard",
+      "text": "折叠键盘在整机中位于前盖内侧，合盖时随前盖翻转收进箱体，开盖后平放于机身前方，是便携机「开箱即用」的交互界面。"
+    },
+    {
+      "id": "floppy_drives_role",
+      "type": "role",
+      "target": "floppy_drives",
+      "text": "双软驱在整机中并排置于箱体中部，一台放系统盘、一台放数据盘，让整机不必外接存储即可运行 CP/M 与办公软件。"
+    },
+    {
+      "id": "motherboard_role",
+      "type": "role",
+      "target": "motherboard",
+      "text": "主板在整机中承载 Z80 处理器、内存与串并口，是整机的运算与接口中枢，也是 CP/M 软件生态得以运行的硬件基础。"
+    },
+    {
+      "id": "power_supply_role",
+      "type": "role",
+      "target": "power_supply",
+      "text": "电源在整机中位于箱体后部，把市电转为整机各部件所需的直流电压，是这台「能提着走的计算机」摆脱外接电源箱的关键。"
+    },
+    {
+      "id": "shell_body_role",
+      "type": "role",
+      "target": "shell_body",
+      "text": "箱体主壳在整机中构成机身的六面外壳，正面开门、背面走线，是整机可提可放的结构骨架。"
+    },
+    {
+      "id": "carry_handle_role",
+      "type": "role",
+      "target": "carry_handle",
+      "text": "提手在整机中跨过箱体顶部，把二十多磅的整机变成可以单手拎走的行李，是「便携」最直白的物证。"
+    },
+    {
+      "id": "cable_storage_role",
+      "type": "role",
+      "target": "cable_storage",
+      "text": "线缆收纳仓在整机中位于箱体内侧，收放电线与可选调制解调器线，让合盖提走时不必另找袋子装线。"
+    },
+    {
+      "id": "crt_tube_role",
+      "type": "role",
+      "target": "crt_tube",
+      "text": "显像管在整机中负责字符显示，屏幕尺寸约 5 英寸，按字符行列排布呈现 CP/M 的文本界面。"
+    },
+    {
+      "id": "crt_bezel_role",
+      "type": "role",
+      "target": "crt_bezel",
+      "text": "屏幕面框在整机中包住显像管前缘，遮住管颈与高压部件，也让前盖合上时屏幕不被键盘压到。"
+    },
+    {
+      "id": "key_matrix_role",
+      "type": "role",
+      "target": "key_matrix",
+      "text": "按键区在整机中提供字母、数字与编辑键，按终端式布局排列，是 CP/M 命令行与文字处理的主要输入面。"
+    },
+    {
+      "id": "fold_hinge_role",
+      "type": "role",
+      "target": "fold_hinge",
+      "text": "折叠铰链在整机中连接前盖与键盘托板，合盖时键盘随之翻转收进箱体，是这台机器「开合即用」的机械核心。"
+    },
+    {
+      "id": "drive_a_role",
+      "type": "role",
+      "target": "drive_a",
+      "text": "软驱 A 在整机中通常装载 CP/M 系统盘，开机后从这一台引导，是整机的启动盘位。"
+    },
+    {
+      "id": "drive_b_role",
+      "type": "role",
+      "target": "drive_b",
+      "text": "软驱 B 在整机中装载数据盘与软件盘，与 A 驱配合完成「系统盘 + 工作盘」的双盘工作流。"
+    },
+    {
+      "id": "drive_faceplate_role",
+      "type": "role",
+      "target": "drive_faceplate",
+      "text": "软驱面板在整机中覆盖两个驱动器开口，露出插盘缝与弹出杆，是用户与磁盘交换数据的接触面。"
+    },
+    {
+      "id": "z80_cpu_role",
+      "type": "role",
+      "target": "z80_cpu",
+      "text": "Z80 处理器在整机中执行 CP/M 的指令流，是 1980 年代 8 位办公软件生态的通用算力底座。"
+    },
+    {
+      "id": "ram_chips_role",
+      "type": "role",
+      "target": "ram_chips",
+      "text": "内存芯片在整机中提供 CP/M 运行所需的工作区，容量按当时标准配置，决定可运行的软件规模。"
+    },
+    {
+      "id": "rom_chips_role",
+      "type": "role",
+      "target": "rom_chips",
+      "text": "引导 ROM 在整机中存放开机自检与引导程序，上电后把控制权交给 A 驱里的系统盘。"
+    },
+    {
+      "id": "serial_port_role",
+      "type": "role",
+      "target": "serial_port",
+      "text": "串口在整机中提供 RS-232 异步通信，可接打印机、终端或调制解调器，是这台机器对外的第一条数据通道。"
+    },
+    {
+      "id": "parallel_port_role",
+      "type": "role",
+      "target": "parallel_port",
+      "text": "并口在整机中提供并行打印输出，接点阵打印机即可把屏幕上的文字变成纸面文件。"
+    },
+    {
+      "id": "transformer_role",
+      "type": "role",
+      "target": "transformer",
+      "text": "变压器在整机中把市电降压整流，为显像管、软驱与主板提供各路直流电压。"
+    },
+    {
+      "id": "power_switch_role",
+      "type": "role",
+      "target": "power_switch",
+      "text": "电源开关在整机中位于箱体侧面，是整机上电与断电的唯一入口。"
+    },
+    {
+      "id": "first_portable",
+      "type": "flow",
+      "target": "whole",
+      "text": "首台便携电脑讲解：Osborne 1 把一台完整的 CP/M 计算机——显示器、键盘、双软驱、电源与主板——收进一个带提手的箱体，使「把电脑拎去客户那里」第一次成为普通小企业可负担的事实，是便携计算线的起点。"
+    },
+    {
+      "id": "cp_m_bundle",
+      "type": "flow",
+      "target": "whole",
+      "text": "CP/M 与捆绑软件讲解：Osborne 1 随机附带 CP/M 2.2 与 WordStar 文字处理、SuperCalc 表格、MBASIC/CBASIC 编程、dBase II 数据库等一套办公软件，买机器即得一套可用的工作环境。"
+    },
+    {
+      "id": "luggable_form",
+      "type": "flow",
+      "target": "whole",
+      "text": "便携形态讲解：整机合盖后像一个带提手的行李箱，屏幕、键盘、双软驱与电源全部收在箱内，插电即可工作，是「luggable（可手提）」这一形态的定型之作。"
+    },
+    {
+      "id": "dual_floppy",
+      "type": "flow",
+      "target": "floppy_drives",
+      "text": "双软驱工作流讲解：A 驱放系统盘负责引导，B 驱放数据盘负责读写文档，换盘即换工作内容，这是软盘时代最典型的工作方式。"
+    },
+    {
+      "id": "text_52x24",
+      "type": "flow",
+      "target": "crt",
+      "text": "字符界面讲解：5 英寸单色显像管按固定行列显示文本，光标在命令行上闪烁，用户以键盘输入指令、以屏幕读取结果，构成 CP/M 时代的标准人机界面。"
+    },
+    {
+      "id": "osborne_effect",
+      "type": "flow",
+      "target": "whole",
+      "text": "奥斯本效应讲解：厂商提前宣布下一代机型，导致消费者持币等待、现有型号销量骤降。Osborne 1 的后续机型预告与公司随后的困境，使这一现象以公司名命名，成为产品节奏管理的经典案例。"
+    },
+    {
+      "id": "bundled_software",
+      "type": "flow",
+      "target": "whole",
+      "text": "捆绑策略讲解：把当时单价不低的商用软件随机器一同提供，用「一套软件的钱买一台机器」重新定义性价比，这一做法直接推动了个人电脑从 hobby 走向办公桌面。"
+    },
+    {
+      "id": "price_position",
+      "type": "flow",
+      "target": "whole",
+      "text": "价格定位讲解：以低于同配置台式系统的整机价格出售，把「便携」从昂贵的实验品变成小企业买得起的生产工具。"
+    },
+    {
+      "id": "port_expansion",
+      "type": "flow",
+      "target": "motherboard",
+      "text": "接口扩展讲解：主板上的串口与并口，加上机内的调制解调器选件位，让整机可接打印机、终端与电话线，从单机文字处理走向数据通信。"
+    },
+    {
+      "id": "z80_cpm",
+      "type": "flow",
+      "target": "motherboard",
+      "text": "Z80 与 CP/M 讲解：Z80 处理器配合 CP/M 操作系统，构成了 1970 年代末到 1980 年代初最通用的 8 位商用软件平台，同一批软件可在众多品牌机器上运行。"
+    }
+  ]
+}

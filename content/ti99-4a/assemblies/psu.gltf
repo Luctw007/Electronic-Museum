@@ -1,0 +1,134 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "TASK-388 03线自建低模网格"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "psu"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "psu_mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_psu",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.62,
+          0.6,
+          0.55,
+          1.0
+        ],
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.75
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.06,
+        0.0,
+        -0.05
+      ],
+      "max": [
+        0.06,
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.055,
+        0.05,
+        -0.045
+      ],
+      "max": [
+        0.055,
+        0.055,
+        0.045
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,j8J1vQAAAADNzEy9j8J1PQAAAADNzEy9j8J1Pc3MTD3NzEy9j8J1vc3MTD3NzEy9j8J1vQAAAADNzEw9j8J1PQAAAADNzEw9j8J1Pc3MTD3NzEw9j8J1vc3MTD3NzEw9rkdhvc3MTD3sUTi9rkdhPc3MTD3sUTi9rkdhPa5HYT3sUTi9rkdhva5HYT3sUTi9rkdhvc3MTD3sUTg9rkdhPc3MTD3sUTg9rkdhPa5HYT3sUTg9rkdhva5HYT3sUTg9AAACAAEAAAADAAIABAAFAAYABAAGAAcAAAABAAUAAAAFAAQAAwAHAAYAAwAGAAIAAAAEAAcAAAAHAAMAAQACAAYAAQAGAAUACAAKAAkACAALAAoADAANAA4ADAAOAA8ACAAJAA0ACAANAAwACwAPAA4ACwAOAAoACAAMAA8ACAAPAAsACQAKAA4ACQAOAA0A",
+      "byteLength": 336
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "emulator": "none",
+  "version": "1.0.0",
+  "system": "TI-99/4A",
+  "media_hint": "cartridge",
+  "bios_required": false,
+  "bios_guide_url": null,
+  "output_sinks": [
+    {
+      "id": "tv_out_0",
+      "surface": "external_crt",
+      "type": "video",
+      "format": "composite"
+    },
+    {
+      "id": "speaker_0",
+      "surface": "speaker",
+      "type": "audio",
+      "format": "pcm16"
+    }
+  ],
+  "input_map": {
+    "up": {
+      "map": "joystick",
+      "key": "axis_y"
+    },
+    "down": {
+      "map": "joystick",
+      "key": "axis_y"
+    },
+    "left": {
+      "map": "joystick",
+      "key": "axis_x"
+    },
+    "right": {
+      "map": "joystick",
+      "key": "axis_x"
+    },
+    "fire": {
+      "map": "joystick",
+      "key": "btn0"
+    },
+    "enter": {
+      "map": "keyboard",
+      "key": "KEY_ENTER"
+    },
+    "escape": {
+      "map": "keyboard",
+      "key": "KEY_ESCAPE"
+    }
+  }
+}

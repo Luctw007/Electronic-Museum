@@ -1,0 +1,146 @@
+[gd_scene load_steps=22 format=3 uid="uid://cnubnd2mailh"]
+
+[ext_resource type="Script" path="res://scripts/gateway_client.gd" id="1_gw"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="2_player"]
+[ext_resource type="Script" path="res://scripts/device_loader.gd" id="3_device"]
+[ext_resource type="Script" path="res://scripts/inspect_controller.gd" id="4_inspect"]
+[ext_resource type="Script" path="res://scripts/device_picker.gd" id="5_picker"]
+[ext_resource type="Script" path="res://scripts/explode_controller.gd" id="6_explode"]
+[ext_resource type="Script" path="res://scripts/explode_panel.gd" id="7_expanel"]
+[ext_resource type="Script" path="res://scripts/exhibit_host.gd" id="8_host"]
+[ext_resource type="Script" path="res://scripts/encyclopedia_panel.gd" id="9_enc"]
+[ext_resource type="Script" path="res://scripts/narr_player.gd" id="10_narr"]
+[ext_resource type="Script" path="res://scripts/startup_check.gd" id="11_startup"]
+[ext_resource type="Script" path="res://scripts/hall_nav_panel.gd" id="12_hallnav"]
+[ext_resource type="Script" path="res://scripts/portal_hub.gd" id="13_portalhub"]
+[ext_resource type="Script" path="res://scripts/narr_tour_controller.gd" id="14_tour"]
+
+[sub_resource type="PlaneMesh" id="plane_1"]
+size = Vector2(20, 20)
+
+[sub_resource type="BoxMesh" id="box_wall_z"]
+size = Vector3(20, 3, 0.3)
+
+[sub_resource type="BoxShape3D" id="box_shape_wall_z"]
+size = Vector3(20, 3, 0.3)
+
+[sub_resource type="BoxMesh" id="box_wall_x"]
+size = Vector3(0.3, 3, 20)
+
+[sub_resource type="BoxShape3D" id="box_shape_wall_x"]
+size = Vector3(0.3, 3, 20)
+
+[sub_resource type="QuadMesh" id="quad_screen"]
+size = Vector2(3.2, 2.4)
+
+[sub_resource type="Environment" id="env_ambient"]
+ambient_light_source = 2
+ambient_light_color = Color(0.45, 0.48, 0.55, 1)
+ambient_light_energy = 0.5
+
+[node name="Main" type="Node3D"]
+
+[node name="Room" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Room"]
+mesh = SubResource("plane_1")
+
+[node name="WallN" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -10)
+mesh = SubResource("box_wall_z")
+
+[node name="Body" type="StaticBody3D" parent="Room/WallN"]
+
+[node name="Shape" type="CollisionShape3D" parent="Room/WallN/Body"]
+shape = SubResource("box_shape_wall_z")
+
+[node name="WallS" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 10)
+mesh = SubResource("box_wall_z")
+
+[node name="Body" type="StaticBody3D" parent="Room/WallS"]
+
+[node name="Shape" type="CollisionShape3D" parent="Room/WallS/Body"]
+shape = SubResource("box_shape_wall_z")
+
+[node name="WallW" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1.5, 0)
+mesh = SubResource("box_wall_x")
+
+[node name="Body" type="StaticBody3D" parent="Room/WallW"]
+
+[node name="Shape" type="CollisionShape3D" parent="Room/WallW/Body"]
+shape = SubResource("box_shape_wall_x")
+
+[node name="WallE" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.5, 0)
+mesh = SubResource("box_wall_x")
+
+[node name="Body" type="StaticBody3D" parent="Room/WallE"]
+
+[node name="Shape" type="CollisionShape3D" parent="Room/WallE/Body"]
+shape = SubResource("box_shape_wall_x")
+
+[node name="Screen" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -9.6)
+mesh = SubResource("quad_screen")
+
+[node name="Light" type="DirectionalLight3D" parent="Room"]
+transform = Transform3D(0.866025, -0.5, 0, 0.25, 0.433013, 0.866025, -0.433013, -0.75, 0.5, 0, 4, 0)
+
+[node name="Camera" type="Camera3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 3)
+script = ExtResource("2_player")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Room"]
+environment = SubResource("env_ambient")
+
+[node name="GatewayClient" type="Node" parent="."]
+script = ExtResource("1_gw")
+
+[node name="NarrPlayer" type="Node" parent="."]
+script = ExtResource("10_narr")
+
+[node name="NarrTourController" type="Node" parent="."]
+script = ExtResource("14_tour")
+
+[node name="StartupCheck" type="Node" parent="."]
+script = ExtResource("11_startup")
+
+[node name="ExhibitHost" type="Node3D" parent="."]
+script = ExtResource("8_host")
+
+[node name="PortalHub" type="Node3D" parent="."]
+script = ExtResource("13_portalhub")
+
+[node name="DeviceRoot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, -2)
+script = ExtResource("3_device")
+
+[node name="InspectController" type="Node3D" parent="DeviceRoot"]
+script = ExtResource("4_inspect")
+
+[node name="ExplodeController" type="Node3D" parent="DeviceRoot"]
+script = ExtResource("6_explode")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="DevicePicker" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("5_picker")
+
+[node name="ExplodePanel" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("7_expanel")
+
+[node name="EncyclopediaPanel" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("9_enc")
+
+[node name="HallNavPanel" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("12_hallnav")
