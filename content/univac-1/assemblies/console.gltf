@@ -1,17 +1,1 @@
-{
-  "asset": { "version": "2.0", "generator": "TASK-193-A placeholder box" },
-  "scene": 0,
-  "scenes": [{ "nodes": [0] }],
-  "nodes": [{ "mesh": 0, "name": "console" }],
-  "meshes": [{ "name": "console_mesh", "primitives": [{ "attributes": { "POSITION": 0 }, "indices": 1, "material": 0 }] }],
-  "materials": [{ "name": "ph", "pbrMetallicRoughness": { "baseColorFactor": [0.7,0.7,0.7,1.0], "metallicFactor": 0.0, "roughnessFactor": 0.9 } }],
-  "accessors": [
-    { "bufferView": 0, "componentType": 5126, "count": 8, "type": "VEC3", "min": [-0.5,-0.5,-0.5], "max": [0.5,0.5,0.5] },
-    { "bufferView": 1, "componentType": 5123, "count": 36, "type": "SCALAR" }
-  ],
-  "bufferViews": [
-    { "buffer": 0, "byteOffset": 0, "byteLength": 96, "target": 34962 },
-    { "buffer": 0, "byteOffset": 96, "byteLength": 72, "target": 34963 }
-  ],
-  "buffers": [{ "uri": "data:application/octet-stream;base64,AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAABAAIAAAACAAMABAAGAAUABAAHAAYABQAGAAIABQACAAEABAAFAAEABAABAAAAAwACAAYAAwAGAAcABAAAAAMABAADAAcA", "byteLength": 168 }]
-}
+{"asset":{"version":"2.0","generator":"TASK-398 03线自建低模网格"},"scene":0,"scenes":[{"nodes":[0]}],"nodes":[{"mesh":0,"name":"console"}],"meshes":[{"name":"console_mesh","primitives":[{"attributes":{"POSITION":0},"indices":1,"material":0},{"attributes":{"POSITION":2},"indices":3,"material":0}]}],"materials":[{"name":"m_console","pbrMetallicRoughness":{"baseColorFactor":[0.8,0.78,0.7,1.0],"metallicFactor":0.15,"roughnessFactor":0.78}}],"accessors":[{"bufferView":0,"componentType":5126,"count":8,"type":"VEC3","min":[-0.65,0.0,-0.45],"max":[0.65,0.8,0.45]},{"bufferView":1,"componentType":5123,"count":36,"type":"SCALAR"},{"bufferView":2,"componentType":5126,"count":8,"type":"VEC3","min":[-0.55,0.75,-0.15],"max":[0.55,0.95,0.44999999999999996]},{"bufferView":3,"componentType":5123,"count":36,"type":"SCALAR"}],"bufferViews":[{"buffer":0,"byteOffset":0,"byteLength":96,"target":34962},{"buffer":0,"byteOffset":96,"byteLength":96,"target":34962},{"buffer":0,"byteOffset":192,"byteLength":72,"target":34963},{"buffer":0,"byteOffset":264,"byteLength":72,"target":34963}],"buffers":[{"uri":"data:application/octet-stream;base64,ZmYmvwAAAABmZua+ZmYmPwAAAABmZua+ZmYmP83MTD9mZua+ZmYmv83MTD9mZua+ZmYmvwAAAABmZuY+ZmYmPwAAAABmZuY+ZmYmP83MTD9mZuY+ZmYmv83MTD9mZuY+zcwMvwAAQD+amRm+zcwMPwAAQD+amRm+zcwMPzMzcz+amRm+zcwMvzMzcz+amRm+zcwMvwAAQD9mZuY+zcwMPwAAQD9mZuY+zcwMPzMzcz9mZuY+zcwMvzMzcz9mZuY+AAACAAEAAAADAAIABQAEAAcABQAHAAYABAAAAAMABAADAAcAAQAFAAYAAQAGAAIAAwACAAYAAwAGAAcABAAFAAEABAABAAAAAAACAAEAAAADAAIABQAEAAcABQAHAAYABAAAAAMABAADAAcAAQAFAAYAAQAGAAIAAwACAAYAAwAGAAcABAAFAAEABAABAAAA","byteLength":336}]}

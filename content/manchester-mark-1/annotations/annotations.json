@@ -1,0 +1,178 @@
+{
+  "annotations": [
+    {
+      "id": "manchester_mark1_role",
+      "type": "role",
+      "target": "manchester_mark1",
+      "text": "Manchester Mark 1 整机，1949 年投入运行的英国电子计算机，把 Baby 验证的存储程序理念扩展成真正可用的机器，是首台商用计算机 Ferranti Mark 1 的源头。"
+    },
+    {
+      "id": "cpu_cabinet_role",
+      "type": "role",
+      "target": "cpu_cabinet",
+      "text": "中央处理机柜在整机中容纳真空管逻辑与变址寄存器，是 Mark 1 相对 Baby 新增的实用化运算核心。"
+    },
+    {
+      "id": "williams_tube_role",
+      "type": "role",
+      "target": "williams_tube",
+      "text": "Williams 管存储机柜在整机中安置阴极射线管存储阵列，用荧光屏上的电荷点保存二进制位，是磁芯普及前的主流随机存储。"
+    },
+    {
+      "id": "drum_storage_role",
+      "type": "role",
+      "target": "drum_storage",
+      "text": "磁鼓存储机柜在整机中提供 Mark 1 新增的磁鼓存储，用旋转鼓面磁化保存数据，容量比 Williams 管更大。"
+    },
+    {
+      "id": "console_role",
+      "type": "role",
+      "target": "console",
+      "text": "操作控制台在整机中提供拨键开关与指示灯，是操作员启动、检视与干预程序的直接接口。"
+    },
+    {
+      "id": "tape_reader_role",
+      "type": "role",
+      "target": "tape_reader",
+      "text": "纸带机在整机中读取穿孔纸带，把程序与数据送入主机，是那个年代最常见的输入方式。"
+    },
+    {
+      "id": "control_unit_role",
+      "type": "role",
+      "target": "control_unit",
+      "text": "控制单元在整机中按指令节拍调度运算与存储，是真空管逻辑的中枢。"
+    },
+    {
+      "id": "arithmetic_unit_role",
+      "type": "role",
+      "target": "arithmetic_unit",
+      "text": "运算单元在整机中执行加减与移位，是 Mark 1 完成科学计算的核心。"
+    },
+    {
+      "id": "index_register_role",
+      "type": "role",
+      "target": "index_register",
+      "text": "变址寄存器在整机中支持地址自动偏移，是 Mark 1 相对 Baby 新增的实用化设计。"
+    },
+    {
+      "id": "crt_store_role",
+      "type": "role",
+      "target": "crt_store",
+      "text": "Williams 管存储阵列在整机中用阴极射线管屏面保存位，读回时需不断重写以补偿电荷衰减。"
+    },
+    {
+      "id": "magnetic_drum_role",
+      "type": "role",
+      "target": "magnetic_drum",
+      "text": "磁鼓在整机中用旋转鼓面的磁化区域保存数据，为 Mark 1 提供后备大容量存储。"
+    },
+    {
+      "id": "switch_panel_role",
+      "type": "role",
+      "target": "switch_panel",
+      "text": "拨键开关面板在整机中用于手工置入地址与数据，是早期计算机的「键盘」。"
+    },
+    {
+      "id": "lamp_panel_role",
+      "type": "role",
+      "target": "lamp_panel",
+      "text": "指示灯面板在整机中以亮灭显示寄存器与状态，是操作员观察机器内部活动的窗口。"
+    },
+    {
+      "id": "tape_head_role",
+      "type": "role",
+      "target": "tape_head",
+      "text": "纸带读写头在整机中把穿孔纸带上的位读入主机，是程序与数据的入口。"
+    },
+    {
+      "id": "stored_program",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "存储程序的实用化：Mark 1 把 Baby 验证的「存储程序」理念扩展成真正可用的计算机，是冯·诺依曼架构落地的重要一步。"
+    },
+    {
+      "id": "ferranti_origin",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "首台商用计算机的源头：Mark 1 的商业化版本 Ferranti Mark 1 是世界首台商用量产计算机，Mark 1 是这条血脉的源头。"
+    },
+    {
+      "id": "manchester_school",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "曼彻斯特学派：与 Baby 一起，Mark 1 代表英国曼彻斯特学派在存储程序计算机上的开创性贡献。"
+    },
+    {
+      "id": "baby_lineage",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "Baby 血缘：Mark 1 直接脱胎于世界首台存储程序计算机 Manchester Baby，是从实验机到实用机的关键一步。"
+    },
+    {
+      "id": "edvac_contrast",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "与 EDVAC 对照：EDVAC 是「先设计后迟到」的蓝图，Mark 1 是「先实验后实用」的落地，两条路径共同构成黎明厅叙事。"
+    },
+    {
+      "id": "commercial_first",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "商用计算机元年：1951 年 Ferranti Mark 1 交付，标志着电子计算机从实验室走向市场，是黎明厅英国支线的关键。"
+    },
+    {
+      "id": "british_branch",
+      "type": "flow",
+      "target": "manchester_mark1",
+      "text": "英国支线：把 Baby、Mark 1、EDSAC 连成「存储程序计算机」的英国群像，串起黎明厅完整叙事。"
+    },
+    {
+      "id": "vacuum_logic",
+      "type": "flow",
+      "target": "cpu_cabinet",
+      "text": "真空管逻辑：机柜内成排真空管完成逻辑与运算，功耗与发热是那个时代绕不开的代价。"
+    },
+    {
+      "id": "index_register_flow",
+      "type": "flow",
+      "target": "cpu_cabinet",
+      "text": "变址寄存器讲解：变址让地址可以自动偏移，是 Mark 1 比 Baby 更「实用」的关键设计之一。"
+    },
+    {
+      "id": "williams_storage",
+      "type": "flow",
+      "target": "williams_tube",
+      "text": "Williams 管存储讲解：电荷写在荧光屏上会衰减，读写电路必须不断刷新，是早期随机存储的取舍。"
+    },
+    {
+      "id": "crt_refresh",
+      "type": "flow",
+      "target": "williams_tube",
+      "text": "刷新代价：Williams 管每次读都会破坏存储，必须读后重写，是这种存储方式最直观的原理难点。"
+    },
+    {
+      "id": "drum_backing",
+      "type": "flow",
+      "target": "drum_storage",
+      "text": "磁鼓后备存储：磁鼓容量更大但访问有旋转等待，是 Mark 1 在 Williams 管之外增加的二级存储。"
+    },
+    {
+      "id": "drum_latency",
+      "type": "flow",
+      "target": "drum_storage",
+      "text": "旋转等待：磁鼓要等数据转到读头下方才能读写，等待时间是早期磁存储的性能瓶颈。"
+    },
+    {
+      "id": "operator_console",
+      "type": "flow",
+      "target": "console",
+      "text": "操作台讲解：拨键写入、灯排读出，人机交互就是人和一整墙机器面对面。"
+    },
+    {
+      "id": "tape_input",
+      "type": "flow",
+      "target": "tape_reader",
+      "text": "纸带输入讲解：程序与数据以穿孔纸带送入，作业是排队跑完的，交互尚未出现。"
+    }
+  ]
+}

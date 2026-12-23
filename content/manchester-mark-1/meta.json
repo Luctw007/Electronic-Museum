@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "id": "manchester-mark-1",
+    "name": {
+      "zh": "Manchester Mark 1",
+      "en": "Manchester Mark 1"
+    },
+    "intro": {
+      "zh": "Manchester Mark 1 是英国曼彻斯特大学 1949 年投入运行的电子计算机，是世界首台存储程序计算机 Manchester Baby 的实用化后继，其商业化版本 Ferranti Mark 1 成为世界首台商用量产计算机。",
+      "en": "The Manchester Mark 1, operational at the University of Manchester in 1949, was the practical successor to the Manchester Baby, the world's first stored-program computer; its commercial version, the Ferranti Mark 1, became the world's first commercially produced computer."
+    },
+    "spec_version": "0.2",
+    "version": "1.0.0",
+    "engine_min_version": "0.1.0",
+    "precision_level": "L2",
+    "era": 1949,
+    "manufacturer": "University of Manchester",
+    "category": "early-computer",
+    "description": "Manchester Mark 1（1949）：真空管逻辑、Williams 管与磁鼓存储、纸带 I/O、成排机柜与控制台；演示向（emulator=none，无成熟模拟器，候选需核实）。",
+    "authors": [
+      {
+        "name": "TASK-398-D 生产",
+        "role": "author"
+      }
+    ],
+    "sources": [
+      {
+        "type": "documentation",
+        "title": "Wikipedia — Manchester Mark 1（索引）",
+        "url": "https://en.wikipedia.org/wiki/Manchester_Mark_1",
+        "license": "cc",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "type": "documentation",
+        "title": "Computer History Museum — Manchester（视觉参考）",
+        "url": "https://www.computerhistory.org/",
+        "license": "visual_reference_only",
+        "accessed_at": "2026-12-24"
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "manchester_mark1",
+      "name": "整机",
+      "role": {
+        "zh": "Manchester Mark 1 整机，1949 年投入运行的英国电子计算机，把 Baby 验证的存储程序理念扩展成真正可用的机器，是首台商用计算机 Ferranti Mark 1 的源头。"
+      },
+      "transform": {
+        "translation": [0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": null,
+      "children": ["cpu_cabinet", "williams_tube", "drum_storage", "console", "tape_reader"],
+      "components": [],
+      "annotations": ["manchester_mark1_role", "stored_program", "ferranti_origin"],
+      "mesh_ref": "assemblies/manchester_mark1.gltf"
+    },
+    {
+      "id": "cpu_cabinet",
+      "name": "中央处理机柜",
+      "role": {
+        "zh": "中央处理机柜在整机中容纳真空管逻辑与变址寄存器，是 Mark 1 相对 Baby 新增的实用化运算核心。"
+      },
+      "transform": {
+        "translation": [-1.2, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "manchester_mark1",
+      "children": [],
+      "components": ["control_unit", "arithmetic_unit", "index_register"],
+      "annotations": ["cpu_cabinet_role", "vacuum_logic"],
+      "mesh_ref": "assemblies/cpu_cabinet.gltf"
+    },
+    {
+      "id": "williams_tube",
+      "name": "Williams 管存储机柜",
+      "role": {
+        "zh": "Williams 管存储机柜在整机中安置阴极射线管存储阵列，用荧光屏上的电荷点保存二进制位，是磁芯普及前的主流随机存储。"
+      },
+      "transform": {
+        "translation": [-0.4, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "manchester_mark1",
+      "children": [],
+      "components": ["crt_store"],
+      "annotations": ["williams_tube_role", "williams_storage"],
+      "mesh_ref": "assemblies/williams_tube.gltf"
+    },
+    {
+      "id": "drum_storage",
+      "name": "磁鼓存储机柜",
+      "role": {
+        "zh": "磁鼓存储机柜在整机中提供 Mark 1 新增的磁鼓存储，用旋转鼓面磁化保存数据，容量比 Williams 管更大。"
+      },
+      "transform": {
+        "translation": [0.4, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "manchester_mark1",
+      "children": [],
+      "components": ["magnetic_drum"],
+      "annotations": ["drum_storage_role", "drum_backing"],
+      "mesh_ref": "assemblies/drum_storage.gltf"
+    },
+    {
+      "id": "console",
+      "name": "操作控制台",
+      "role": {
+        "zh": "操作控制台在整机中提供拨键开关与指示灯，是操作员启动、检视与干预程序的直接接口。"
+      },
+      "transform": {
+        "translation": [1.2, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "manchester_mark1",
+      "children": [],
+      "components": ["switch_panel", "lamp_panel"],
+      "annotations": ["console_role", "operator_console"],
+      "mesh_ref": "assemblies/console.gltf"
+    },
+    {
+      "id": "tape_reader",
+      "name": "纸带机",
+      "role": {
+        "zh": "纸带机在整机中读取穿孔纸带，把程序与数据送入主机，是那个年代最常见的输入方式。"
+      },
+      "transform": {
+        "translation": [2.0, 0, 0],
+        "rotation": [0, 0, 0, 1],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "parent": "manchester_mark1",
+      "children": [],
+      "components": ["tape_head"],
+      "annotations": ["tape_reader_role", "tape_input"],
+      "mesh_ref": "assemblies/tape_reader.gltf"
+    }
+  ],
+  "components": [
+    {
+      "id": "control_unit",
+      "name": "控制单元",
+      "type": "control",
+      "role": {
+        "zh": "控制单元在整机中按指令节拍调度运算与存储，是真空管逻辑的中枢。"
+      },
+      "assembly": "cpu_cabinet",
+      "annotations": ["control_unit_role"]
+    },
+    {
+      "id": "arithmetic_unit",
+      "name": "运算单元",
+      "type": "alu",
+      "role": {
+        "zh": "运算单元在整机中执行加减与移位，是 Mark 1 完成科学计算的核心。"
+      },
+      "assembly": "cpu_cabinet",
+      "annotations": ["arithmetic_unit_role"]
+    },
+    {
+      "id": "index_register",
+      "name": "变址寄存器",
+      "type": "register",
+      "role": {
+        "zh": "变址寄存器在整机中支持地址自动偏移，是 Mark 1 相对 Baby 新增的实用化设计。"
+      },
+      "assembly": "cpu_cabinet",
+      "annotations": ["index_register_role"]
+    },
+    {
+      "id": "crt_store",
+      "name": "Williams 管存储阵列",
+      "type": "ram",
+      "role": {
+        "zh": "Williams 管存储阵列在整机中用阴极射线管屏面保存位，读回时需不断重写以补偿电荷衰减。"
+      },
+      "assembly": "williams_tube",
+      "annotations": ["crt_store_role"]
+    },
+    {
+      "id": "magnetic_drum",
+      "name": "磁鼓",
+      "type": "storage",
+      "role": {
+        "zh": "磁鼓在整机中用旋转鼓面的磁化区域保存数据，为 Mark 1 提供后备大容量存储。"
+      },
+      "assembly": "drum_storage",
+      "annotations": ["magnetic_drum_role"]
+    },
+    {
+      "id": "switch_panel",
+      "name": "拨键开关面板",
+      "type": "switch",
+      "role": {
+        "zh": "拨键开关面板在整机中用于手工置入地址与数据，是早期计算机的「键盘」。"
+      },
+      "assembly": "console",
+      "annotations": ["switch_panel_role"]
+    },
+    {
+      "id": "lamp_panel",
+      "name": "指示灯面板",
+      "type": "indicator",
+      "role": {
+        "zh": "指示灯面板在整机中以亮灭显示寄存器与状态，是操作员观察机器内部活动的窗口。"
+      },
+      "assembly": "console",
+      "annotations": ["lamp_panel_role"]
+    },
+    {
+      "id": "tape_head",
+      "name": "纸带读写头",
+      "type": "head",
+      "role": {
+        "zh": "纸带读写头在整机中把穿孔纸带上的位读入主机，是程序与数据的入口。"
+      },
+      "assembly": "tape_reader",
+      "annotations": ["tape_head_role"]
+    }
+  ],
+  "runtime": {
+    "emulator": "none",
+    "version": "1.0.0",
+    "system": "Manchester Mark 1",
+    "media_hint": "tape",
+    "bios_required": false,
+    "bios_guide_url": null,
+    "output_sinks": [
+      {
+        "id": "lamp_panel_0",
+        "surface": "indicator_lamps",
+        "type": "hid",
+        "format": "lamp"
+      },
+      {
+        "id": "speaker_0",
+        "surface": "speaker",
+        "type": "audio",
+        "format": "pcm"
+      }
+    ],
+    "input_map": {
+      "enter": {
+        "map": "keyboard",
+        "key": "KEY_ENTER"
+      },
+      "escape": {
+        "map": "keyboard",
+        "key": "KEY_ESCAPE"
+      }
+    }
+  }
+}
