@@ -129,7 +129,8 @@
         "keyboard",
         "mainboard",
         "speaker",
-        "disk_ii"
+        "disk_ii",
+        "monitor"
       ],
       "components": [],
       "annotations": [
@@ -173,7 +174,7 @@
       "annotations": [
         "case_role"
       ],
-      "mesh_ref": "meshes/case.gltf"
+      "mesh_ref": "meshes/case.glb"
     },
     {
       "id": "lid",
@@ -655,8 +656,7 @@
       "annotations": [
         "keyboard_role",
         "keyboard_flow"
-      ],
-      "mesh_ref": "meshes/keyboard.gltf"
+      ]
     },
     {
       "id": "keycap_array",
@@ -828,8 +828,7 @@
       ],
       "annotations": [
         "mainboard_role"
-      ],
-      "mesh_ref": "meshes/mainboard.gltf"
+      ]
     },
     {
       "id": "rom_section",
@@ -1427,7 +1426,7 @@
         "disk_ii_role",
         "disk_read_anim"
       ],
-      "mesh_ref": "meshes/disk_ii.gltf"
+      "mesh_ref": "meshes/disk_ii.glb"
     },
     {
       "id": "disk_mech",
@@ -1901,6 +1900,36 @@
       "annotations": [
         "slot_7_role"
       ]
+    },
+    {
+      "id": "monitor",
+      "name": "显示器 Monitor II",
+      "role": {
+        "zh": "显示器 Monitor II 在整机中负责显示文字与彩色图形，是 Apple II 的主要输出设备。"
+      },
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "parent": "apple_ii",
+      "children": [],
+      "components": [],
+      "annotations": [],
+      "mesh_ref": "meshes/monitor.glb"
     }
   ],
   "components": [

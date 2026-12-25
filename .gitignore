@@ -38,3 +38,9 @@ docs/PROJECT_STATS.md
 # 各账号本地工作状态
 .workbuddy/
 
+# 建模备份（第三方 / AI 模型草稿，红线：草稿不入库）
+**/_backup/
+
+# 引擎内容包同步产物（由 scripts/sync_content.py 从 content/ 同步，本地生成，不入库）
+engine/content/
+
